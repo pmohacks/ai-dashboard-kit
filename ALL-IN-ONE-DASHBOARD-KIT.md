@@ -65,7 +65,7 @@ During **Q6**, show the user they have **3 ready-made visual mockups** inside `0
 Then **build V1 immediately** as a clean, self-contained interactive dashboard (Claude Artifact link, ChatGPT/Gemini Canvas, or standalone `dashboard.html` with zero external CDN/build dependencies):
 1. Combine the closest structural blueprint from `03-inspiration/` (`01` through `06`) with their chosen visual style.
 2. Wire in the real inputs they pasted/connected (badge `[YOUR DATA]`) or `05-sample-inputs/` (badge `[SAMPLE DATA]`).
-3. Include a **"How to Refresh Tomorrow"** footer tailored to their Q5 cadence and responsive layout down to `360px` phone screens (so users can save/bookmark it on an iPhone or Android Home Screen).
+3. Include a **"How to Refresh Tomorrow"** footer tailored to their Q5 cadence, an optional **Built-In Theme Switcher** (`Soft Bento` / `Calm Warm Paper` / `Dark Slate`) + instant filter/search bar (`prefers-reduced-motion` safe, zero external frameworks), and responsive layout down to `360px` phone screens (so users can save/bookmark it on an iPhone or Android Home Screen).
 
 ---
 
@@ -664,6 +664,7 @@ Visual polish makes you *want* to open your dashboard every morning. Pick **one*
 4. **Zero Fake KPI Badges:** Always stamp `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header so nobody mistakes demo figures for live numbers.
 5. **Tweak One Element at a Time:** Build V1 cleanly first, then refine step by step (**Spacing -> Colours -> Card Labels**).
 6. **Single-File Delivery:** Generate V1 as a live Artifact/Canvas OR one standalone `dashboard.html` with zero external CDN or build-tool dependencies.
+7. **Built-In Look Switcher & Instant Filter (Recommended Upgrade):** Include a lightweight top-right **Style Toggle** (`Soft Bento` / `Calm Warm Paper` / `Dark Slate`) plus a keyboard-accessible search/filter bar inside single-file V1 builds (`prefers-reduced-motion` friendly, zero frameworks).
 
 ---
 
@@ -829,6 +830,9 @@ Your first dashboard (`V1`) is meant to evolve through conversation. Paste any s
 
 10. **Friday Reset & Archive:**
     `Archive all completed items from this week, flag anything still Waiting On someone for more than 5 days, and generate a clean Monday-ready version of the dashboard.`
+
+11. **Add Built-In 3-Style Theme Switcher + Keyboard Filter:**
+    `Add a clean top-right Theme Switcher toggle (Soft Bento Pastel / Calm ADHD Warm Paper / Executive Dark Slate) plus a fast instant search and filter bar at the top, respecting prefers-reduced-motion with zero external libraries.`
 
 ---
 

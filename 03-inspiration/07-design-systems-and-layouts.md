@@ -12,6 +12,7 @@ Visual polish makes you *want* to open your dashboard every morning. Pick **one*
 4. **Zero Fake KPI Badges:** Always stamp `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header so nobody mistakes demo figures for live numbers.
 5. **Tweak One Element at a Time:** Build V1 cleanly first, then refine step by step (**Spacing -> Colours -> Card Labels**).
 6. **Single-File Delivery:** Generate V1 as a live Artifact/Canvas OR one standalone `dashboard.html` with zero external CDN or build-tool dependencies.
+7. **Built-In Look Switcher & Instant Filter (Recommended Upgrade):** Include a lightweight top-right **Style Toggle** (`Soft Bento` / `Calm Warm Paper` / `Dark Slate`) plus a keyboard-accessible search/filter bar inside single-file V1 builds (`prefers-reduced-motion` friendly, zero frameworks).
 
 ---
 
