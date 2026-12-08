@@ -16,9 +16,9 @@ Ask the user:
 > 4. **Job Search & Career Pivot Hub** (applications, follow-up timers, interviews, outreach)
 > 5. **Solo Business / Freelance OS** (client deliverables, unpaid invoices, leads, deep work)
 > 6. **Study & Exam Prep HQ** (countdown, weak topics, mock trend, daily streak)
-> 7. **2-minute test drive first with sample data** (zero setup, preview styles safely first)
+> 7. **Preview with sample data first** (pair with `1` through `6`, for example `1 + 7`, to preview your chosen domain with safe `[SAMPLE DATA]` before connecting real accounts)
 
-*(If the user picks `7`, jump straight to Q6 to pick a visual style, build a sample V1 using `05-sample-inputs/`, and then return to Q1 to tailor for their real life.)*
+*(If the user picks `7` alone, ask Q6 for visual theme and build a sample V1 using `05-sample-inputs/`, then invite them back to Q1. If they pick a domain plus `7`, walk through Q2 to Q6 normally while testing on `[SAMPLE DATA]`.)*
 
 ---
 

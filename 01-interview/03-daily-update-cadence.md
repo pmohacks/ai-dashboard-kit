@@ -19,10 +19,10 @@ Most AI dashboards die on Day 3 because refreshing them feels harder than just o
 ## Mode C: The 2-Minute Voice/Text Morning Brain Dump (Zero Connectors Needed)
 
 **Best for:** Busy founders, ADHD workflows, Yahoo/iCloud users without native MCPs, or locked-down environments.
-- **Morning Ritual (90 seconds):** Dictate or paste 6 messy lines into your dashboard chat:
-  1. Today's calendar meetings (copied or spoken)
-  2. Top 3 fires or urgent emails
-  3. Any task waiting on someone else
+- **Morning Ritual (90 seconds):** Dictate or paste 6 simple lines into your dashboard chat (or optional in-dashboard Paste Refresh box using this simple grammar):
+  - `Cal: 09:00 - 09:30 Standup` (today's calendar blocks)
+  - `[ ] Lock Q1 budget row by 11:00` (top 3 fires or priorities)
+  - `Wait: Alex - Cutover sign-off` (anyone waiting on you or owing you a reply)
 - **AI Output:** Your AI immediately updates the HTML/Artifact dashboard state, highlights overdue follow-ups, and locks your Top 3 blocks for the day.
 
 ---

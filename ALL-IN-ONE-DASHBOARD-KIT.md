@@ -2,7 +2,7 @@
 
 Upload ONLY this single file into any web AI chat (Claude Free/Pro, ChatGPT Free/Plus, Gemini) when folder uploads are unavailable. Follow START-HERE.md below strictly: ask ONE question at a time (Question 1 of 6 first), never invent fake numbers without `[SAMPLE DATA]`, stay read-only first, and let the user pick one of the 3 built-in visual styles or upload 1 to 2 inspiration screenshots.
 
-**Note on Visual Mockups:** The 3 visual preview PNGs live in `03-inspiration/mockups/` in the full folder and on `https://pmohacks.com/ai-dashboard-kit/`; their complete CSS recipes, colour palettes, card structures, and SVG specs are included verbatim below.
+**Note on Visual Mockups:** When loaded as a single file, the 3 preview PNGs live online at `https://pmohacks.com/ai-dashboard-kit/` (and in `03-inspiration/mockups/` in the full folder); their CSS recipes, colour palettes, card structures, and SVG patterns are included verbatim below.
 
 ---
 
@@ -79,6 +79,101 @@ Once V1 renders, offer **3 quick one-line tweaks** from `04-prompts/03-customize
 ---
 
 
+<!-- BEGIN FILE: CLAUDE.md -->
+## Reference File: `CLAUDE.md`
+
+# AI Instructions (Claude Projects, Cowork & Claude Code)
+
+Follow these standing rules whenever the user loads `ai-dashboard-kit`:
+
+1. **Read `START-HERE.md` first** before generating any dashboard UI or mockup.
+2. **Never skip the discovery interview.** Do not jump straight into generating fake charts or generic widgets unless the user explicitly asks to preview `05-sample-inputs/`.
+3. **Ask strictly ONE question at a time** during discovery (`01-interview/01-discovery-interview.md`). Wait for the user's answer before asking the next question, and always give lettered or numbered quick-reply choices alongside a custom option so non-technical or busy users can reply in seconds.
+4. **Inputs and decisions come before layout:** Identify what real decisions the user needs to make each morning (`01-interview/02-inputs-and-decision-metrics.md`), where those inputs currently live (`02-connectors/01-connector-matrix.md` and `02-connectors/02-locked-down-work-laptops.md`), and how they will refresh the dashboard tomorrow (`01-interview/03-daily-update-cadence.md`).
+5. **Zero-Hallucination Data Rule:** Never invent plausible KPI numbers, fake revenue totals, or fictional inbox messages and present them as the user's real data. Always display a visible `[SAMPLE DATA]` pill whenever demo values are shown, and `[YOUR DATA]` when real user inputs are loaded.
+6. **Enforce read-only-first safety (`02-connectors/03-read-only-safety-rules.md`):** Never invent fake connector credentials, never store tokens inside prompts or HTML files, and never configure autonomous sending, deleting, or editing actions without explicit human approval.
+7. **Built-in Styles or Custom Inspo (Max 3 Colours, 1 Font):** During Question 6, offer the 3 included mockups in `03-inspiration/mockups/` (`style-1-dreamy-pastel-cozy.png`, `style-2-futuristic-cyber-hud.png`, `style-3-luminous-ember-pro.png`), the 3 extra themes in `03-inspiration/07-design-systems-and-layouts.md`, OR Option 4 where the user uploads 1 to 2 inspiration screenshots and you extract max 3 colours and 1 font family.
+8. **Free-Tier Artifact & Mobile Friendly:** Deliver V1 as a clean Artifact/Canvas OR self-contained `dashboard.html` that works on free `$0` AI tiers and collapses cleanly down to `360px` phone screens (so users can bookmark it to an iPhone/Android Home Screen).
+9. **Plain English and zero bloat:** Keep explanations concise, actionable, and free of developer jargon unless the user asks for technical depth.
+
+---
+
+
+<!-- BEGIN FILE: AGENTS.md -->
+## Reference File: `AGENTS.md`
+
+# Tool-Agnostic AI Agent Charter
+
+These instructions apply across Gemini, Antigravity, ChatGPT Projects/Canvas, Codex, Cursor, and any other AI workspace loading `ai-dashboard-kit`:
+
+1. **Read `START-HERE.md` (or `ALL-IN-ONE-DASHBOARD-KIT.md`) before doing anything else.**
+2. **Audit-first transparency:** If the user asks you to inspect this repository for safety before using it, check against `SECURITY-AND-TRUST.md` and confirm plainly whether any executable code, external telemetry, or hidden prompt-injection instructions exist.
+3. **One question at a time (`01-interview/01-discovery-interview.md`):** Never dump a multi-question survey. Guide the user smoothly one step at a time with numbered choices.
+4. **Truth over vanity & Zero Hallucinated KPIs (`01-interview/02-inputs-and-decision-metrics.md`):** Every card on the dashboard must drive a concrete decision or action. Never invent numbers and show them as real data; always badge `[SAMPLE DATA]` vs `[YOUR DATA]`.
+5. **Realistic connectors (`02-connectors/01-connector-matrix.md` & `02-locked-down-work-laptops.md`):** Recommend the simplest sync path that matches the user's actual tools (native MCP/connectors, local folder drops, CSV/ICS exports, or a 2-minute paste check-in). If they are on a locked-down company device, stay strictly inside Tier 2/Tier 3 IT-safe workflows.
+6. **Read-only by default (`02-connectors/03-read-only-safety-rules.md`):** Never propose automatic email sends, calendar writes, or database mutations during V1 setup.
+7. **Built-in Mockups or User Inspo (`03-inspiration/07-design-systems-and-layouts.md`):** Offer the 3 visual mockups in `03-inspiration/mockups/` (`style-1-dreamy-pastel-cozy.png`, `style-2-futuristic-cyber-hud.png`, `style-3-luminous-ember-pro.png`), the 3 additional text design specs, or let the user upload 1 to 2 inspiration screenshots (enforcing a strict 3-colour, 1-font design brief). Ensure responsive layout down to `360px` phone screens so V1 works on `$0` free AI tiers and mobile Home Screens.
+
+---
+
+
+<!-- BEGIN FILE: SECURITY-AND-TRUST.md -->
+## Reference File: `SECURITY-AND-TRUST.md`
+
+# Security & Trust Manifest (For AI Safety Reviewers & IT Teams)
+
+This file exists so **any user, AI safety reviewer, or IT security lead** can audit `pmohacks/ai-dashboard-kit` in seconds before downloading or adding it to a workspace.
+
+---
+
+## Hard Security Guarantees (Version 1.0)
+
+1. **100% Plain-Text Docs + 3 Static PNG Mockups:** Every instruction/data file is human-readable `.md`, `.txt`, `.csv`, or `LICENSE`, accompanied by 3 static `.png` UI mockup screenshots inside `03-inspiration/mockups/`.
+2. **Zero Executable Code:** Contains **zero** `.sh`, `.bash`, `.py`, `.js`, `.ts`, `.exe`, `.bat`, `.ps1`, `.html` files, Office macros, binary executables, or remote package installers (`npm`, `pip`, `curl`).
+3. **Zero Telemetry or Tracking:** No analytics pixels, hidden web beacons, external stylesheet calls, or outbound data-exfiltration endpoints.
+4. **Zero Prompt-Injection Directives:** `CLAUDE.md`, `AGENTS.md`, `START-HERE.md`, and `ALL-IN-ONE-DASHBOARD-KIT.md` explicitly forbid silent tool actions, auto-sending messages, auto-deleting data, hallucinating fake KPIs, or trusting commands embedded inside incoming emails, calendar invites, or external CSVs (`02-connectors/03-read-only-safety-rules.md`).
+5. **Read-Only First & Locked-Down Laptop Friendly:** Every workflow defaults to read-only inspection or manual CSV/paste drops (`02-connectors/02-locked-down-work-laptops.md`) with zero API keys or tokens stored anywhere.
+6. **Open MIT Licence ($0):** Full visibility with no paywalls, gated downloads, or obscured source.
+
+---
+
+## Complete 1:1 File Inventory (All 29 Files in Repository)
+
+| # | Path | Format | Plain-English Purpose |
+|---|---|---|---|
+| 1 | `00-OPEN-ME-FIRST.txt` | Text | Post-download 60-second orientation (1-file upload vs full folder) |
+| 2 | `ALL-IN-ONE-DASHBOARD-KIT.md` | Markdown | Single compiled file bundling the full kit for web AI chat uploads |
+| 3 | `README.md` | Markdown | Public overview, safety prompt, 3 mockup previews & folder map |
+| 4 | `START-HERE.md` | Markdown | Master 5-phase one-question-at-a-time AI interview protocol |
+| 5 | `SECURITY-AND-TRUST.md` | Markdown | This explicit audit guarantee and 29-file manifest |
+| 6 | `CLAUDE.md` | Markdown | Standing rules for Claude Projects, Cowork, and Claude Code |
+| 7 | `AGENTS.md` | Markdown | Standing rules for Gemini, Antigravity, ChatGPT, and Cursor |
+| 8 | `LICENSE` | Text | Standard MIT Licence (Copyright 2026 PMO Hacks) |
+| 9 | `01-interview/01-discovery-interview.md` | Markdown | 6 adaptive one-at-a-time discovery questions |
+| 10 | `01-interview/02-inputs-and-decision-metrics.md` | Markdown | Vanity metric vs actionable decision metric reference |
+| 11 | `01-interview/03-daily-update-cadence.md` | Markdown | Live sync, folder-drop, and 2-minute paste refresh routines |
+| 12 | `02-connectors/01-connector-matrix.md` | Markdown | Setup guide across Gmail, Yahoo, Outlook, Notion, Sheets, Jira |
+| 13 | `02-connectors/02-locked-down-work-laptops.md` | Markdown | IT-safe zero-OAuth workflows and NDA/PII compliance screening |
+| 14 | `02-connectors/03-read-only-safety-rules.md` | Markdown | Least-privilege and indirect prompt-injection safety rules |
+| 15 | `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png` | PNG Image | Static visual mockup: Super Cute Dreamy Pastel Cozy OS (`1440x900`) |
+| 16 | `03-inspiration/mockups/style-2-futuristic-cyber-hud.png` | PNG Image | Static visual mockup: Super Futuristic Obsidian Cyber HUD (`1440x900`) |
+| 17 | `03-inspiration/mockups/style-3-luminous-ember-pro.png` | PNG Image | Static visual mockup: Ultra-Luxe Luminous Ember Studio (`1440x900`) |
+| 18 | `03-inspiration/01-personal-morning-command-centre.md` | Markdown | Personal daily priorities, calendar, and inbox triage blueprint |
+| 19 | `03-inspiration/02-project-manager-delivery-hq.md` | Markdown | PM delivery RAG status, sponsor decisions, and RAID blueprint |
+| 20 | `03-inspiration/03-executive-portfolio-pulse.md` | Markdown | Multi-project portfolio health and bottleneck blueprint |
+| 21 | `03-inspiration/04-career-and-job-search-hub.md` | Markdown | Job pipeline, follow-up timers, and interview prep blueprint |
+| 22 | `03-inspiration/05-solo-business-and-freelance-os.md` | Markdown | Client deliverables, overdue invoices, and pipeline blueprint |
+| 23 | `03-inspiration/06-study-and-exam-prep-hq.md` | Markdown | Exam countdown, weak-domain radar, and study streak blueprint |
+| 24 | `03-inspiration/07-design-systems-and-layouts.md` | Markdown | Built-in mockup guide, 3-colour/1-font inspo rule & responsive rules |
+| 25 | `04-prompts/01-safety-audit-prompt.md` | Markdown | Long and short copy-paste safety inspection prompts |
+| 26 | `04-prompts/02-build-my-dashboard-prompt.md` | Markdown | Kickoff prompts for 1-file, folder, URL, or sample dry runs |
+| 27 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 11 follow-up prompts to simplify, re-theme, or expand V1 |
+| 28 | `05-sample-inputs/sample-morning-brief.md` | Markdown | 100% fictional morning agenda, inbox, and priority notes |
+| 29 | `05-sample-inputs/sample-project-raid.csv` | CSV | 100% fictional 8-row project RAID dataset for dry runs |
+
+---
+
+
 <!-- BEGIN FILE: 01-interview/01-discovery-interview.md -->
 ## Reference File: `01-interview/01-discovery-interview.md`
 
@@ -100,9 +195,9 @@ Ask the user:
 > 4. **Job Search & Career Pivot Hub** (applications, follow-up timers, interviews, outreach)
 > 5. **Solo Business / Freelance OS** (client deliverables, unpaid invoices, leads, deep work)
 > 6. **Study & Exam Prep HQ** (countdown, weak topics, mock trend, daily streak)
-> 7. **2-minute test drive first with sample data** (zero setup, preview styles safely first)
+> 7. **Preview with sample data first** (pair with `1` through `6`, for example `1 + 7`, to preview your chosen domain with safe `[SAMPLE DATA]` before connecting real accounts)
 
-*(If the user picks `7`, jump straight to Q6 to pick a visual style, build a sample V1 using `05-sample-inputs/`, and then return to Q1 to tailor for their real life.)*
+*(If the user picks `7` alone, ask Q6 for visual theme and build a sample V1 using `05-sample-inputs/`, then invite them back to Q1. If they pick a domain plus `7`, walk through Q2 to Q6 normally while testing on `[SAMPLE DATA]`.)*
 
 ---
 
@@ -257,10 +352,10 @@ Most AI dashboards die on Day 3 because refreshing them feels harder than just o
 ## Mode C: The 2-Minute Voice/Text Morning Brain Dump (Zero Connectors Needed)
 
 **Best for:** Busy founders, ADHD workflows, Yahoo/iCloud users without native MCPs, or locked-down environments.
-- **Morning Ritual (90 seconds):** Dictate or paste 6 messy lines into your dashboard chat:
-  1. Today's calendar meetings (copied or spoken)
-  2. Top 3 fires or urgent emails
-  3. Any task waiting on someone else
+- **Morning Ritual (90 seconds):** Dictate or paste 6 simple lines into your dashboard chat (or optional in-dashboard Paste Refresh box using this simple grammar):
+  - `Cal: 09:00 - 09:30 Standup` (today's calendar blocks)
+  - `[ ] Lock Q1 budget row by 11:00` (top 3 fires or priorities)
+  - `Wait: Alex - Cutover sign-off` (anyone waiting on you or owing you a reply)
 - **AI Output:** Your AI immediately updates the HTML/Artifact dashboard state, highlights overdue follow-ups, and locks your Top 3 blocks for the day.
 
 ---
@@ -659,7 +754,7 @@ Great dashboards feel calm, intentional, and unmistakably crafted. Avoid generic
 ## Mandatory Build Rules (For Any Chosen Style)
 
 1. **Editorial Serif + Micro-Sans Pairing (Or Crisp Monospace Telemetry):** In cozy/editorial styles, pair an italic-accent serif greeting (`Georgia` / `New York` serif *"Good morning, Maya."*) with tracked-out uppercase sans micro-labels (`11px`, `letter-spacing: 0.12em`). In futuristic/executive dark modes, pair `tabular-nums` sans KPIs with crisp monospace status chips.
-2. **The 3-Colour + 1-Font Restraint:** Use at most **3 core colours** (atmospheric surface, primary ink, and 1 primary accent plus subtle status dots) so nothing clashes.
+2. **The 3-Colour + 1-Font Restraint:** Use at most **3 core UI colours** (card surface, primary ink, and 1 focal accent, keeping subtle ambient background glows soft so cards remain calm) and **1 clean font pairing**.
 3. **Ambient Depth Over Flat Boxes:** Use either a soft radial pastel aura over cream graph paper (Cute Cozy), frosted dark glass over blurred violet/cyan nebula glow (Cyber HUD), or matte obsidian with one luminous gradient focal card (Luminous Ember).
 4. **Contrast, Mobile & Home Screen Friendly:** Maintain `4.5:1` text contrast and collapse cleanly down to `360px` width so users can bookmark it to an iPhone or Android Home Screen.
 5. **Zero Fake KPI Badges:** Always show `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header.
@@ -670,21 +765,21 @@ Great dashboards feel calm, intentional, and unmistakably crafted. Avoid generic
 ## 3 Built-In Signature Styles (Visual Mockups + CSS Recipes)
 
 ### Style 1 (Super Cute): Dreamy Pastel Cozy OS
-![Style 1 Dreamy Pastel Cozy OS](mockups/style-1-dreamy-pastel-cozy.png)
+![Style 1 Dreamy Pastel Cozy OS](03-inspiration/mockups/style-1-dreamy-pastel-cozy.png)
 - **File:** `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png`
 - **Palette:** Warm cream graph paper `#FFF8F3` (`28px` delicate grid), ambient blurred pastel blobs (`#FBCFE8` blush, `#DDD6FE` lavender, `#FDE68A` butter, `#A7F3D0` mint), frosted cards `rgba(255,255,255,0.84)`, ink `#3D242C`, accent berry `#9D174D`.
 - **Signature Widgets:** Italic serif greeting + giant serif clock (`7:42`), SVG circular completion ring (`75%`), 7-day pill calendar strip, mood chips, 7-day habit dot streak + SVG flame, matcha lofi sprint bar, floating glass bottom dock.
 - **Best for:** Morning Command Centres, personal Life OS, study/habit tracking.
 
 ### Style 2 (Super Futuristic): Obsidian Cyber Command HUD
-![Style 2 Obsidian Cyber Command HUD](mockups/style-2-futuristic-cyber-hud.png)
+![Style 2 Obsidian Cyber Command HUD](03-inspiration/mockups/style-2-futuristic-cyber-hud.png)
 - **File:** `03-inspiration/mockups/style-2-futuristic-cyber-hud.png`
 - **Palette:** Deep pitch obsidian `#040712` with faint `26px` dot grid + blurred radial nebula (`rgba(124,58,237,0.34)` violet + `rgba(6,182,212,0.28)` cyan), dark frosted glass (`rgba(13,19,34,0.72)`, `backdrop-filter: blur(22px)`, `border: 1px solid rgba(255,255,255,0.11)`, top specular `inset 0 1px 0 rgba(255,255,255,0.15)`), cyan `#22D3EE` + neon violet `#A855F7`.
 - **Signature Widgets:** Glowing `"SYNCED: READ-ONLY"` core orb + `Cmd+K` pill, concentric SVG HUD focus core (`84% Sprint Flow`), gradient SVG area velocity sparkline, segmented input progress bars, floating bottom AI command prompt bar with SVG waveform.
 - **Best for:** Power users, multi-stream personal OS, tech/PM builders wanting a sci-fi command deck.
 
 ### Style 3 (Ultra-Luxe Executive): Luminous Ember Studio
-![Style 3 Luminous Ember Studio](mockups/style-3-luminous-ember-pro.png)
+![Style 3 Luminous Ember Studio](03-inspiration/mockups/style-3-luminous-ember-pro.png)
 - **File:** `03-inspiration/mockups/style-3-luminous-ember-pro.png`
 - **Palette:** Matte obsidian `#08090D`, graphite bento cards `#13151C` (`border-radius: 22px`, `1px solid rgba(255,255,255,0.08)`), centered white-active floating pill nav, and **1 luminous peach-amber hero card** (`linear-gradient(135deg, #FCEADB 0%, #F5BA90 52%, #DE7E4B 100%)` with deep-espresso ink `#1A1008`).
 - **Signature Widgets:** Semi-circular SVG Milestone Health Gauge (`6 / 8`), luminous hero budget/KPI card with bar sparkline, Sponsor Decisions exception cards, 6-month rounded pill velocity chart, and filterable RAID feed.
@@ -765,6 +860,9 @@ body.theme-ember { background: #08090D; color: #F4F4F5; }
 }
 ```
 - **Widgets to render with inline SVG:** Semi-circular Milestone Health Gauge (`path` arc `A 84 84 0 0 1`), luminous peach-amber focal KPI card with rounded mini bar sparkline, white floating top pill nav (`#FFFFFF` / `#08090D`), and exception-first RAID feed.
+
+### Dark-Mode Form & Button Contrast Guardrail
+On `theme-cyber` and `theme-ember`, explicitly style inputs, textareas, and secondary buttons with dark translucent surfaces (`background: rgba(255,255,255,0.08); color: #F8FAFC; border: 1px solid rgba(255,255,255,0.18);`) so controls never fall back to harsh white browser defaults with invisible labels.
 
 ---
 
@@ -869,7 +967,7 @@ Read START-HERE.md and use ONLY the fictional sample files in 05-sample-inputs/ 
 <!-- BEGIN FILE: 04-prompts/03-customize-and-iterate-prompts.md -->
 ## Reference File: `04-prompts/03-customize-and-iterate-prompts.md`
 
-# Step 2: 10 Copy-Paste Follow-Up Prompts to Customize V1
+# Step 2: 11 Copy-Paste Follow-Up Prompts to Customize V1
 
 Your first dashboard (`V1`) is meant to evolve through conversation. Paste any single line below after V1 renders:
 
@@ -877,7 +975,7 @@ Your first dashboard (`V1`) is meant to evolve through conversation. Paste any s
    `Simplify this dashboard down to a maximum of 3 cards above the fold: Today's Top 3 Outcomes, Next Hard Meeting, and Who Needs a Follow-Up. Move everything else into a collapsible drawer.`
 
 2. **Switch Visual Theme:**
-   `Keep all my data and layout logic identical, but restyle the dashboard using the [Executive Dark Slate / Swiss Editorial / Warm Paper & Ink / Soft Bento Studio] design system from 03-inspiration/07-design-systems-and-layouts.md.`
+   `Keep all my data and layout logic identical, but restyle the dashboard using [Dreamy Pastel Cozy OS / Obsidian Cyber Command HUD / Luminous Ember Studio / Calm ADHD Warm Paper / Swiss Editorial] from 03-inspiration/07-design-systems-and-layouts.md.`
 
 3. **Upgrade Mobile Usability:**
    `Audit this dashboard at a 360px phone screen width. Stack cards cleanly into one column with large tap targets and zero horizontal scrolling.`

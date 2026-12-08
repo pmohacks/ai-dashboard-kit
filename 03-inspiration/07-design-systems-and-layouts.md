@@ -7,7 +7,7 @@ Great dashboards feel calm, intentional, and unmistakably crafted. Avoid generic
 ## Mandatory Build Rules (For Any Chosen Style)
 
 1. **Editorial Serif + Micro-Sans Pairing (Or Crisp Monospace Telemetry):** In cozy/editorial styles, pair an italic-accent serif greeting (`Georgia` / `New York` serif *"Good morning, Maya."*) with tracked-out uppercase sans micro-labels (`11px`, `letter-spacing: 0.12em`). In futuristic/executive dark modes, pair `tabular-nums` sans KPIs with crisp monospace status chips.
-2. **The 3-Colour + 1-Font Restraint:** Use at most **3 core colours** (atmospheric surface, primary ink, and 1 primary accent plus subtle status dots) so nothing clashes.
+2. **The 3-Colour + 1-Font Restraint:** Use at most **3 core UI colours** (card surface, primary ink, and 1 focal accent, keeping subtle ambient background glows soft so cards remain calm) and **1 clean font pairing**.
 3. **Ambient Depth Over Flat Boxes:** Use either a soft radial pastel aura over cream graph paper (Cute Cozy), frosted dark glass over blurred violet/cyan nebula glow (Cyber HUD), or matte obsidian with one luminous gradient focal card (Luminous Ember).
 4. **Contrast, Mobile & Home Screen Friendly:** Maintain `4.5:1` text contrast and collapse cleanly down to `360px` width so users can bookmark it to an iPhone or Android Home Screen.
 5. **Zero Fake KPI Badges:** Always show `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header.
@@ -113,6 +113,9 @@ body.theme-ember { background: #08090D; color: #F4F4F5; }
 }
 ```
 - **Widgets to render with inline SVG:** Semi-circular Milestone Health Gauge (`path` arc `A 84 84 0 0 1`), luminous peach-amber focal KPI card with rounded mini bar sparkline, white floating top pill nav (`#FFFFFF` / `#08090D`), and exception-first RAID feed.
+
+### Dark-Mode Form & Button Contrast Guardrail
+On `theme-cyber` and `theme-ember`, explicitly style inputs, textareas, and secondary buttons with dark translucent surfaces (`background: rgba(255,255,255,0.08); color: #F8FAFC; border: 1px solid rgba(255,255,255,0.18);`) so controls never fall back to harsh white browser defaults with invisible labels.
 
 ---
 

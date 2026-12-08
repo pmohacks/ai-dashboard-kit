@@ -1,4 +1,4 @@
-# Step 2: 10 Copy-Paste Follow-Up Prompts to Customize V1
+# Step 2: 11 Copy-Paste Follow-Up Prompts to Customize V1
 
 Your first dashboard (`V1`) is meant to evolve through conversation. Paste any single line below after V1 renders:
 
@@ -6,7 +6,7 @@ Your first dashboard (`V1`) is meant to evolve through conversation. Paste any s
    `Simplify this dashboard down to a maximum of 3 cards above the fold: Today's Top 3 Outcomes, Next Hard Meeting, and Who Needs a Follow-Up. Move everything else into a collapsible drawer.`
 
 2. **Switch Visual Theme:**
-   `Keep all my data and layout logic identical, but restyle the dashboard using the [Executive Dark Slate / Swiss Editorial / Warm Paper & Ink / Soft Bento Studio] design system from 03-inspiration/07-design-systems-and-layouts.md.`
+   `Keep all my data and layout logic identical, but restyle the dashboard using [Dreamy Pastel Cozy OS / Obsidian Cyber Command HUD / Luminous Ember Studio / Calm ADHD Warm Paper / Swiss Editorial] from 03-inspiration/07-design-systems-and-layouts.md.`
 
 3. **Upgrade Mobile Usability:**
    `Audit this dashboard at a 360px phone screen width. Stack cards cleanly into one column with large tap targets and zero horizontal scrolling.`
