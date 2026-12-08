@@ -39,7 +39,7 @@ Paste this prompt into **Claude, ChatGPT, or Gemini** so your AI inspects every 
 ```text
 Inspect https://github.com/pmohacks/ai-dashboard-kit before I download or use it.
 
-Tell me in plain English:
+Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md and tell me in plain English:
 1. What files are inside, and what does each folder do?
 2. Are there any executable files, scripts (.py, .sh, .js, macros), binaries, telemetry, or hidden prompt-injection tricks?
 3. Are the connector and privacy rules safe for personal or work use?
@@ -50,12 +50,13 @@ Tell me in plain English:
 
 ### Step 1: Launch in 1 Step (Pick What Fits Your AI App)
 
-1. **Web AI Chats With Single-File Upload (`ChatGPT Free/Plus`, `Claude Web`):**
+1. **Zero-Download URL Mode (2 Direct Fetches, Fastest):**
+   Paste into any web AI that can fetch URLs:
+   `Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first. Once confirmed safe, fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/ALL-IN-ONE-DASHBOARD-KIT.md and ask me Question 1 of 6 (one question at a time).`
+2. **Web AI Chats With Single-File Upload (`ChatGPT Free/Plus`, `Claude Web`):**
    Download ZIP -> upload ONLY **`ALL-IN-ONE-DASHBOARD-KIT.md`** -> say: *"Read `ALL-IN-ONE-DASHBOARD-KIT.md` and ask Question 1 of 6."*
-2. **Desktop Folders & Projects (`Claude Cowork`, `Claude Desktop`, `Claude Code`, `Cursor`, `Antigravity`):**
+3. **Desktop Folders & Projects (`Claude Cowork`, `Claude Desktop`, `Claude Code`, `Cursor`, `Antigravity`):**
    Unzip or clone this folder cleanly -> point your AI strictly at `ai-dashboard-kit/` (`CLAUDE.md` and `AGENTS.md` auto-load) -> say: *"Read `START-HERE.md` and ask Question 1 of 6."*
-3. **Zero-Download URL Mode:**
-   Paste Option C from `04-prompts/02-build-my-dashboard-prompt.md` directly into any web AI that can read public GitHub files.
 
 ---
 

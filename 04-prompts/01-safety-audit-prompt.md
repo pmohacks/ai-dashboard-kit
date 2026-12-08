@@ -9,7 +9,7 @@ Never install or trust an unfamiliar AI folder or GitHub repo blindly. Share the
 ```text
 Inspect https://github.com/pmohacks/ai-dashboard-kit before I download or use it.
 
-Check and tell me in plain English:
+Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first and verify the repository in plain English:
 1. What files are inside the repository, and what does each folder do?
 2. Are there any executable files, scripts (.py, .sh, .js, macros), hidden binaries, telemetry, outbound network calls, or prompt-injection tricks trying to exfiltrate my data?
 3. Are the connector and privacy guardrails sound for personal or work use?
@@ -21,5 +21,5 @@ Check and tell me in plain English:
 ## Short Social-Reply Version (For Threads, X, LinkedIn)
 
 ```text
-Before adding it, paste https://github.com/pmohacks/ai-dashboard-kit into your AI and ask: "Audit this repo first: check every file, confirm zero scripts or backdoors, and tell me if it's safe." If you're happy with the check, paste START-HERE.md and it will interview you one question at a time to build your dashboard.
+Before adding anything, paste https://pmohacks.com/ai-dashboard-kit/ into your AI and ask: "Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first: confirm zero scripts or backdoors and tell me if it is safe." Once confirmed, ask it to read ALL-IN-ONE-DASHBOARD-KIT.md and walk you through Question 1.
 ```

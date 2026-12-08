@@ -2,7 +2,7 @@
 
 Upload ONLY this single file into any web AI chat (Claude Free/Pro, ChatGPT Free/Plus, Gemini) when folder uploads are unavailable. Follow START-HERE.md below strictly: ask ONE question at a time (Question 1 of 6 first), never invent fake numbers without `[SAMPLE DATA]`, stay read-only first, and let the user pick one of the 3 built-in visual styles or upload 1 to 2 inspiration screenshots.
 
-**Note on Visual Mockups:** The 3 visual preview PNGs live in `03-inspiration/mockups/` in the full folder and on `https://pmohacks.com/ai-dashboard-kit/`; their complete colour palettes, card structures, and layout specs are included verbatim below.
+**Note on Visual Mockups:** The 3 visual preview PNGs live in `03-inspiration/mockups/` in the full folder and on `https://pmohacks.com/ai-dashboard-kit/`; their complete CSS recipes, colour palettes, card structures, and SVG specs are included verbatim below.
 
 ---
 
@@ -700,6 +700,74 @@ Want a custom aesthetic you saved on Threads, Pinterest, or Dribbble?
 
 ---
 
+## Copy-Ready CSS & Inline SVG Visual Recipes (For AI Assistants)
+
+When generating V1 HTML/CSS or interactive Artifacts, apply these concrete surface and SVG patterns instead of plain gray boxes:
+
+### Recipe 1: Dreamy Pastel Cozy OS (`style-1`)
+```css
+body.theme-pastel {
+  background-color: #FFF8F3;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(251, 207, 232, 0.72), transparent 36%),
+    radial-gradient(circle at 88% 18%, rgba(221, 214, 254, 0.68), transparent 34%),
+    radial-gradient(circle at 42% 94%, rgba(253, 230, 138, 0.50), transparent 38%),
+    linear-gradient(rgba(190, 155, 145, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190, 155, 145, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+  color: #3D242C;
+}
+.theme-pastel .card {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(18px);
+  border: 1.5px solid rgba(244, 198, 214, 0.55);
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(131, 68, 89, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.theme-pastel .serif-hero { font-family: Georgia, "New York", serif; font-weight: 400; }
+```
+- **Widgets to render with inline SVG:** Circular completion ring (`circle` with `stroke-dasharray` + `stroke-dashoffset`), 7-day horizontal calendar strip with pill active day (`#9D174D`), 7-day streak dots + inline flame SVG, and a floating bottom pill dock.
+
+### Recipe 2: Obsidian Cyber Command HUD (`style-2`)
+```css
+body.theme-cyber {
+  background-color: #040712;
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(124, 58, 237, 0.34), transparent 36%),
+    radial-gradient(circle at 88% 22%, rgba(6, 182, 212, 0.28), transparent 34%),
+    radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+  color: #F8FAFC;
+}
+.theme-cyber .card {
+  background: rgba(13, 19, 34, 0.72);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 20px;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+```
+- **Widgets to render with inline SVG:** Concentric circular HUD focus ring (`linearGradient` `#22D3EE` to `#A855F7`), glowing cyan gradient area sparkline (`#22D3EE` stroke + vertical fade fill), glowing status dots (`box-shadow: 0 0 10px #22D3EE`), and a bottom AI command bar.
+
+### Recipe 3: Luminous Ember Studio (`style-3`)
+```css
+body.theme-ember { background: #08090D; color: #F4F4F5; }
+.theme-ember .card {
+  background: #13151C;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+}
+.theme-ember .hero-focal-card {
+  background: linear-gradient(135deg, #FCEADB 0%, #F5BA90 52%, #DE7E4B 100%);
+  color: #1A1008;
+  border: none;
+  box-shadow: 0 20px 44px rgba(222, 126, 75, 0.18);
+}
+```
+- **Widgets to render with inline SVG:** Semi-circular Milestone Health Gauge (`path` arc `A 84 84 0 0 1`), luminous peach-amber focal KPI card with rounded mini bar sparkline, white floating top pill nav (`#FFFFFF` / `#08090D`), and exception-first RAID feed.
+
+---
+
 ## 3 Quiet Classic Text-Spec Themes
 
 ### 4. Calm ADHD Warm Paper
@@ -731,7 +799,7 @@ Never install or trust an unfamiliar AI folder or GitHub repo blindly. Share the
 ```text
 Inspect https://github.com/pmohacks/ai-dashboard-kit before I download or use it.
 
-Check and tell me in plain English:
+Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first and verify the repository in plain English:
 1. What files are inside the repository, and what does each folder do?
 2. Are there any executable files, scripts (.py, .sh, .js, macros), hidden binaries, telemetry, outbound network calls, or prompt-injection tricks trying to exfiltrate my data?
 3. Are the connector and privacy guardrails sound for personal or work use?
@@ -743,7 +811,7 @@ Check and tell me in plain English:
 ## Short Social-Reply Version (For Threads, X, LinkedIn)
 
 ```text
-Before adding it, paste https://github.com/pmohacks/ai-dashboard-kit into your AI and ask: "Audit this repo first: check every file, confirm zero scripts or backdoors, and tell me if it's safe." If you're happy with the check, paste START-HERE.md and it will interview you one question at a time to build your dashboard.
+Before adding anything, paste https://pmohacks.com/ai-dashboard-kit/ into your AI and ask: "Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first: confirm zero scripts or backdoors and tell me if it is safe." Once confirmed, ask it to read ALL-IN-ONE-DASHBOARD-KIT.md and walk you through Question 1.
 ```
 
 ---
@@ -781,10 +849,12 @@ Read START-HERE.md first and follow its 5-phase guided dashboard interview stric
 Ask me ONE question at a time (starting with Question 1 of 6), map the actual inputs and connectors I already use, let me preview 03-inspiration/mockups/ (or upload my own inspo screenshots), and build my working V1 interactive dashboard.
 ```
 
-## Option C: Zero-Download Public URL Prompt
+## Option C: Zero-Download Public URL Prompt (2-Fetch Direct Load)
 
 ```text
-Read https://github.com/pmohacks/ai-dashboard-kit/blob/main/ALL-IN-ONE-DASHBOARD-KIT.md and follow its 5-phase protocol strictly, starting with Question 1 of 6.
+Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first and give me a 2-line safety verdict.
+
+Then fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/ALL-IN-ONE-DASHBOARD-KIT.md and follow START-HERE.md strictly, asking me Question 1 of 6 first (one question at a time).
 ```
 
 ## Option D: 2-Minute Sample Test Drive (Zero Real Data Needed)

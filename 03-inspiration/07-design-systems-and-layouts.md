@@ -48,6 +48,74 @@ Want a custom aesthetic you saved on Threads, Pinterest, or Dribbble?
 
 ---
 
+## Copy-Ready CSS & Inline SVG Visual Recipes (For AI Assistants)
+
+When generating V1 HTML/CSS or interactive Artifacts, apply these concrete surface and SVG patterns instead of plain gray boxes:
+
+### Recipe 1: Dreamy Pastel Cozy OS (`style-1`)
+```css
+body.theme-pastel {
+  background-color: #FFF8F3;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(251, 207, 232, 0.72), transparent 36%),
+    radial-gradient(circle at 88% 18%, rgba(221, 214, 254, 0.68), transparent 34%),
+    radial-gradient(circle at 42% 94%, rgba(253, 230, 138, 0.50), transparent 38%),
+    linear-gradient(rgba(190, 155, 145, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190, 155, 145, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+  color: #3D242C;
+}
+.theme-pastel .card {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(18px);
+  border: 1.5px solid rgba(244, 198, 214, 0.55);
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(131, 68, 89, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.theme-pastel .serif-hero { font-family: Georgia, "New York", serif; font-weight: 400; }
+```
+- **Widgets to render with inline SVG:** Circular completion ring (`circle` with `stroke-dasharray` + `stroke-dashoffset`), 7-day horizontal calendar strip with pill active day (`#9D174D`), 7-day streak dots + inline flame SVG, and a floating bottom pill dock.
+
+### Recipe 2: Obsidian Cyber Command HUD (`style-2`)
+```css
+body.theme-cyber {
+  background-color: #040712;
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(124, 58, 237, 0.34), transparent 36%),
+    radial-gradient(circle at 88% 22%, rgba(6, 182, 212, 0.28), transparent 34%),
+    radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+  color: #F8FAFC;
+}
+.theme-cyber .card {
+  background: rgba(13, 19, 34, 0.72);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 20px;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+```
+- **Widgets to render with inline SVG:** Concentric circular HUD focus ring (`linearGradient` `#22D3EE` to `#A855F7`), glowing cyan gradient area sparkline (`#22D3EE` stroke + vertical fade fill), glowing status dots (`box-shadow: 0 0 10px #22D3EE`), and a bottom AI command bar.
+
+### Recipe 3: Luminous Ember Studio (`style-3`)
+```css
+body.theme-ember { background: #08090D; color: #F4F4F5; }
+.theme-ember .card {
+  background: #13151C;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+}
+.theme-ember .hero-focal-card {
+  background: linear-gradient(135deg, #FCEADB 0%, #F5BA90 52%, #DE7E4B 100%);
+  color: #1A1008;
+  border: none;
+  box-shadow: 0 20px 44px rgba(222, 126, 75, 0.18);
+}
+```
+- **Widgets to render with inline SVG:** Semi-circular Milestone Health Gauge (`path` arc `A 84 84 0 0 1`), luminous peach-amber focal KPI card with rounded mini bar sparkline, white floating top pill nav (`#FFFFFF` / `#08090D`), and exception-first RAID feed.
+
+---
+
 ## 3 Quiet Classic Text-Spec Themes
 
 ### 4. Calm ADHD Warm Paper

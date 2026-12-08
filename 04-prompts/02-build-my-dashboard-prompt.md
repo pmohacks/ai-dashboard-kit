@@ -27,10 +27,12 @@ Read START-HERE.md first and follow its 5-phase guided dashboard interview stric
 Ask me ONE question at a time (starting with Question 1 of 6), map the actual inputs and connectors I already use, let me preview 03-inspiration/mockups/ (or upload my own inspo screenshots), and build my working V1 interactive dashboard.
 ```
 
-## Option C: Zero-Download Public URL Prompt
+## Option C: Zero-Download Public URL Prompt (2-Fetch Direct Load)
 
 ```text
-Read https://github.com/pmohacks/ai-dashboard-kit/blob/main/ALL-IN-ONE-DASHBOARD-KIT.md and follow its 5-phase protocol strictly, starting with Question 1 of 6.
+Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first and give me a 2-line safety verdict.
+
+Then fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/ALL-IN-ONE-DASHBOARD-KIT.md and follow START-HERE.md strictly, asking me Question 1 of 6 first (one question at a time).
 ```
 
 ## Option D: 2-Minute Sample Test Drive (Zero Real Data Needed)
