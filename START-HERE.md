@@ -44,16 +44,16 @@ Ask Q5 to lock their easiest refresh habit, then move directly to Q6.
 ## Phase 4: Pick Built-In Mockup Style (or Upload Your Own Inspo), Then Build V1
 
 During **Q6**, show the user they have **3 ready-made visual mockups** inside `03-inspiration/mockups/` PLUS the option to **upload 1 to 2 inspiration screenshots** of their own:
-- **Style 1 (`style-1-soft-bento-morning.png`):** Soft Bento Pastel Morning OS (warm cream `#F7F5F2`, soft rounded cards, sage + warm amber + slate ink)
-- **Style 2 (`style-2-calm-adhd-focus.png`):** Calm ADHD Warm Paper (`#F5F2EB`, max 3 cards above the fold, zero visual noise, collapsed backlog drawer)
-- **Style 3 (`style-3-executive-dark-slate.png`):** Executive Dark Slate Delivery HQ (`#0B1120` control room, KPI strip, Sponsor Decisions, filterable RAID table)
+- **Style 1 (`style-1-dreamy-pastel-cozy.png`):** Super Cute Dreamy Pastel Cozy OS (warm milk graph-paper canvas `#FFF8F3` with blush/lavender/mint glow, serif greeting, completion ring, 7-day pill calendar strip, lofi focus timer)
+- **Style 2 (`style-2-futuristic-cyber-hud.png`):** Super Futuristic Obsidian Cyber HUD (`#040712` nebula backdrop, dark frosted glass cards with specular edge, glowing circular focus core, cyan area telemetry, bottom command bar)
+- **Style 3 (`style-3-luminous-ember-pro.png`):** Ultra-Luxe Luminous Ember Studio (matte obsidian `#08090D` + warm peach-amber gradient hero KPI card, semi-circular milestone gauge, 6-month pill velocity chart)
 - **Option 4 (Upload Your Own Inspo):** Invite them to upload 1 to 2 screenshots of dashboards they love online. Extract a strict **max 3-colour + 1-font design brief** (`03-inspiration/07-design-systems-and-layouts.md`) and refine one element at a time (spacing -> colours -> labels).
-- *(Also note 3 additional text-spec themes live in `03-inspiration/07-design-systems-and-layouts.md`: Swiss Editorial, Warm Paper & Ink, and High-Contrast Terminal.)*
+- *(Also note 3 additional text-spec themes live in `03-inspiration/07-design-systems-and-layouts.md`: Calm ADHD Warm Paper, Swiss Editorial, and High-Contrast Terminal.)*
 
 Then **build V1 immediately** as a clean, self-contained interactive dashboard (Claude Artifact link, ChatGPT/Gemini Canvas, or standalone `dashboard.html` with zero external CDN/build dependencies):
 1. Combine the closest structural blueprint from `03-inspiration/` (`01` through `06`) with their chosen visual style.
 2. Wire in the real inputs they pasted/connected (badge `[YOUR DATA]`) or `05-sample-inputs/` (badge `[SAMPLE DATA]`).
-3. Include a **"How to Refresh Tomorrow"** footer tailored to their Q5 cadence, an optional **Built-In Theme Switcher** (`Soft Bento` / `Calm Warm Paper` / `Dark Slate`) + instant filter/search bar (`prefers-reduced-motion` safe, zero external frameworks), and responsive layout down to `360px` phone screens (so users can save/bookmark it on an iPhone or Android Home Screen).
+3. Include a **"How to Refresh Tomorrow"** footer tailored to their Q5 cadence, an optional **Built-In Theme Switcher** (`Dreamy Pastel` / `Cyber HUD` / `Luminous Ember`) + instant filter/search bar (`prefers-reduced-motion` safe, zero external frameworks), and responsive layout down to `360px` phone screens (so users can save/bookmark it on an iPhone or Android Home Screen).
 
 ---
 

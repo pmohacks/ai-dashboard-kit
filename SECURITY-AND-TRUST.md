@@ -33,9 +33,9 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 12 | `02-connectors/01-connector-matrix.md` | Markdown | Setup guide across Gmail, Yahoo, Outlook, Notion, Sheets, Jira |
 | 13 | `02-connectors/02-locked-down-work-laptops.md` | Markdown | IT-safe zero-OAuth workflows and NDA/PII compliance screening |
 | 14 | `02-connectors/03-read-only-safety-rules.md` | Markdown | Least-privilege and indirect prompt-injection safety rules |
-| 15 | `03-inspiration/mockups/style-1-soft-bento-morning.png` | PNG Image | Static visual mockup: Soft Bento Pastel Morning OS (`1440x900`) |
-| 16 | `03-inspiration/mockups/style-2-calm-adhd-focus.png` | PNG Image | Static visual mockup: Calm ADHD Warm Paper (`1440x900`) |
-| 17 | `03-inspiration/mockups/style-3-executive-dark-slate.png` | PNG Image | Static visual mockup: Executive Dark Slate Delivery HQ (`1440x900`) |
+| 15 | `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png` | PNG Image | Static visual mockup: Super Cute Dreamy Pastel Cozy OS (`1440x900`) |
+| 16 | `03-inspiration/mockups/style-2-futuristic-cyber-hud.png` | PNG Image | Static visual mockup: Super Futuristic Obsidian Cyber HUD (`1440x900`) |
+| 17 | `03-inspiration/mockups/style-3-luminous-ember-pro.png` | PNG Image | Static visual mockup: Ultra-Luxe Luminous Ember Studio (`1440x900`) |
 | 18 | `03-inspiration/01-personal-morning-command-centre.md` | Markdown | Personal daily priorities, calendar, and inbox triage blueprint |
 | 19 | `03-inspiration/02-project-manager-delivery-hq.md` | Markdown | PM delivery RAG status, sponsor decisions, and RAID blueprint |
 | 20 | `03-inspiration/03-executive-portfolio-pulse.md` | Markdown | Multi-project portfolio health and bottleneck blueprint |
@@ -45,6 +45,6 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 24 | `03-inspiration/07-design-systems-and-layouts.md` | Markdown | Built-in mockup guide, 3-colour/1-font inspo rule & responsive rules |
 | 25 | `04-prompts/01-safety-audit-prompt.md` | Markdown | Long and short copy-paste safety inspection prompts |
 | 26 | `04-prompts/02-build-my-dashboard-prompt.md` | Markdown | Kickoff prompts for 1-file, folder, URL, or sample dry runs |
-| 27 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 10 follow-up prompts to simplify, re-theme, or expand V1 |
+| 27 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 11 follow-up prompts to simplify, re-theme, or expand V1 |
 | 28 | `05-sample-inputs/sample-morning-brief.md` | Markdown | 100% fictional morning agenda, inbox, and priority notes |
 | 29 | `05-sample-inputs/sample-project-raid.csv` | CSV | 100% fictional 8-row project RAID dataset for dry runs |

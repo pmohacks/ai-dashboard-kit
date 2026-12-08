@@ -1,8 +1,8 @@
 # AI Dashboard Starter Kit (v1.0)
 
-**Turn any AI assistant (`$0` free or paid Claude, ChatGPT, or Gemini) into a guided dashboard architect that interviews you first, maps your real inputs and connectors, and builds a working custom dashboard in 15 minutes.**
+**Turn any AI assistant (`$0` free or paid Claude, ChatGPT, or Gemini) into a guided dashboard architect that interviews you first, maps your real inputs and connectors, and builds a jaw-dropping working dashboard in 15 minutes.**
 
-Plain-text Markdown, text, fictional sample CSVs, and 3 static UI mockup images. **Zero scripts. Zero executables. Zero backdoors.** Free forever at **$0** under the MIT Licence.
+Plain-text Markdown, text, fictional sample CSVs, and 3 high-res visual UI mockup images. **Zero scripts. Zero executables. Zero backdoors.** Free forever at **$0** under the MIT Licence.
 
 - Beginner front-door guide & one-prompt launcher: `https://pmohacks.com/ai-dashboard-kit/`
 
@@ -10,12 +10,12 @@ Plain-text Markdown, text, fictional sample CSVs, and 3 static UI mockup images.
 
 ## Why Most Viral AI Dashboards Break on Day 3
 
-Scrolling social feeds makes AI dashboards look like design magic. Most viral screenshots are pretty mockups filled with invented numbers that still force you to update 6 to 8 apps by hand.
+Scrolling Threads or X makes AI dashboards look like design magic. Most viral screenshots are either empty visual mockups filled with invented numbers, or pretty templates locked behind yearly subscriptions.
 
 A dashboard only saves you time when it builds in the right order:
 1. **Decisions first:** What 3 questions must this answer in 30 seconds each morning?
 2. **Real inputs & connectors second:** Where do your emails, calendars, tasks, notes, and sheets actually live (Gmail, Yahoo, Outlook, Apple Calendar, Notion, Google Docs, Excel/CSV, Jira, Obsidian)?
-3. **Clean design last:** Wrap those live or 60-second-refreshed inputs into one of 3 proven styles (or your own uploaded inspo screenshots, matched cleanly in max 3 colours and 1 font).
+3. **10/10 visual craft last:** Wrap those live or 60-second-refreshed inputs into one of 3 viral-grade styles below (or upload your own inspo screenshots, matched cleanly in max 3 colours and 1 font).
 
 ---
 
@@ -23,11 +23,11 @@ A dashboard only saves you time when it builds in the right order:
 
 Every style works on `$0` free AI tiers inside interactive Artifacts/Canvas or as a single standalone `dashboard.html` file you can save to your iPhone or Android Home Screen:
 
-| Style 1: Soft Bento Pastel Morning OS | Style 2: Calm ADHD Warm Paper | Style 3: Executive Dark Slate Delivery HQ |
+| Style 1 (Super Cute): Dreamy Pastel Cozy OS | Style 2 (Super Futuristic): Obsidian Cyber HUD | Style 3 (Ultra-Luxe): Luminous Ember Studio |
 |---|---|---|
-| ![Style 1 Soft Bento Pastel](03-inspiration/mockups/style-1-soft-bento-morning.png) | ![Style 2 Calm ADHD Warm Paper](03-inspiration/mockups/style-2-calm-adhd-focus.png) | ![Style 3 Executive Dark Slate](03-inspiration/mockups/style-3-executive-dark-slate.png) |
+| ![Style 1 Dreamy Pastel Cozy OS](03-inspiration/mockups/style-1-dreamy-pastel-cozy.png) | ![Style 2 Obsidian Cyber HUD](03-inspiration/mockups/style-2-futuristic-cyber-hud.png) | ![Style 3 Luminous Ember Studio](03-inspiration/mockups/style-3-luminous-ember-pro.png) |
 
-**Or Option 4: Bring Your Own Inspo.** Upload 1 to 2 screenshots of any dashboard look you saw online and the kit enforces a strict **max 3 colours + 1 font** design brief (tweaking spacing -> colours -> labels one step at a time).
+**Or Option 4: Bring Your Own Inspo.** Upload 1 to 2 screenshots of any dashboard aesthetic you love online and the kit extracts its layout rhythm and colour mood in **max 3 colours + 1 font** while keeping `[YOUR DATA]` separated cleanly from `[SAMPLE DATA]`.
 
 ---
 
@@ -51,11 +51,11 @@ Tell me in plain English:
 ### Step 1: Launch in 1 Step (Pick What Fits Your AI App)
 
 1. **Web AI Chats With Single-File Upload (`ChatGPT Free/Plus`, `Claude Web`):**
-   Download ZIP -> upload ONLY **`ALL-IN-ONE-DASHBOARD-KIT.md`** -> paste Option A from `04-prompts/02-build-my-dashboard-prompt.md` (or ask your AI to read `ALL-IN-ONE-DASHBOARD-KIT.md` and ask Question 1).
+   Download ZIP -> upload ONLY **`ALL-IN-ONE-DASHBOARD-KIT.md`** -> say: *"Read `ALL-IN-ONE-DASHBOARD-KIT.md` and ask Question 1 of 6."*
 2. **Desktop Folders & Projects (`Claude Cowork`, `Claude Desktop`, `Claude Code`, `Cursor`, `Antigravity`):**
    Unzip or clone this folder cleanly -> point your AI strictly at `ai-dashboard-kit/` (`CLAUDE.md` and `AGENTS.md` auto-load) -> say: *"Read `START-HERE.md` and ask Question 1 of 6."*
 3. **Zero-Download URL Mode:**
-   Paste Option C from `04-prompts/02-build-my-dashboard-prompt.md` directly into any web AI that can browse public GitHub links.
+   Paste Option C from `04-prompts/02-build-my-dashboard-prompt.md` directly into any web AI that can read public GitHub files.
 
 ---
 
@@ -95,21 +95,21 @@ ai-dashboard-kit/
 |
 |-- 03-inspiration/
 |   |-- mockups/
-|   |   |-- style-1-soft-bento-morning.png   <-- Visual Style 1: Soft Bento Pastel Morning OS
-|   |   |-- style-2-calm-adhd-focus.png      <-- Visual Style 2: Calm ADHD Warm Paper
-|   |   `-- style-3-executive-dark-slate.png <-- Visual Style 3: Executive Dark Slate HQ
+|   |   |-- style-1-dreamy-pastel-cozy.png   <-- Super Cute: Dreamy Pastel Cozy OS
+|   |   |-- style-2-futuristic-cyber-hud.png <-- Super Futuristic: Obsidian Cyber HUD
+|   |   `-- style-3-luminous-ember-pro.png   <-- Ultra-Luxe: Luminous Ember Studio
 |   |-- 01-personal-morning-command-centre.md
 |   |-- 02-project-manager-delivery-hq.md
 |   |-- 03-executive-portfolio-pulse.md
 |   |-- 04-career-and-job-search-hub.md
 |   |-- 05-solo-business-and-freelance-os.md
 |   |-- 06-study-and-exam-prep-hq.md
-|   `-- 07-design-systems-and-layouts.md     <-- Built-in mockups + 3-colour/1-font inspo rule
+|   `-- 07-design-systems-and-layouts.md     <-- Viral CSS recipes + 3-colour/1-font inspo rule
 |
 |-- 04-prompts/
 |   |-- 01-safety-audit-prompt.md            <-- Full & short Threads/X safety audit prompts
 |   |-- 02-build-my-dashboard-prompt.md      <-- 1-file, folder, URL & sample kickoff prompts
-|   `-- 03-customize-and-iterate-prompts.md  <-- 10 one-line V1 -> V2 customization upgrades
+|   `-- 03-customize-and-iterate-prompts.md  <-- 11 one-line V1 -> V2 customization upgrades
 |
 `-- 05-sample-inputs/
     |-- sample-morning-brief.md              <-- Fictional personal day & inbox for dry runs

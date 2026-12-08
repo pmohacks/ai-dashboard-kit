@@ -33,4 +33,4 @@ Your first dashboard (`V1`) is meant to evolve through conversation. Paste any s
     `Archive all completed items from this week, flag anything still Waiting On someone for more than 5 days, and generate a clean Monday-ready version of the dashboard.`
 
 11. **Add Built-In 3-Style Theme Switcher + Keyboard Filter:**
-    `Add a clean top-right Theme Switcher toggle (Soft Bento Pastel / Calm ADHD Warm Paper / Executive Dark Slate) plus a fast instant search and filter bar at the top, respecting prefers-reduced-motion with zero external libraries.`
+    `Add a clean top-right Theme Switcher toggle (Dreamy Pastel Cozy / Cyber HUD / Luminous Ember) plus a fast instant search and filter bar at the top, respecting prefers-reduced-motion with zero external libraries.`

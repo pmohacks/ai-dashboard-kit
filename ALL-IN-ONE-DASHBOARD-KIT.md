@@ -2,7 +2,7 @@
 
 Upload ONLY this single file into any web AI chat (Claude Free/Pro, ChatGPT Free/Plus, Gemini) when folder uploads are unavailable. Follow START-HERE.md below strictly: ask ONE question at a time (Question 1 of 6 first), never invent fake numbers without `[SAMPLE DATA]`, stay read-only first, and let the user pick one of the 3 built-in visual styles or upload 1 to 2 inspiration screenshots.
 
-**Note on Visual Mockups:** The 3 visual preview PNGs live in `03-inspiration/mockups/` in the full folder and on the `https://pmohacks.com/ai-dashboard-kit/` page; their complete colour palettes, card structures, and layout specs are included verbatim below.
+**Note on Visual Mockups:** The 3 visual preview PNGs live in `03-inspiration/mockups/` in the full folder and on `https://pmohacks.com/ai-dashboard-kit/`; their complete colour palettes, card structures, and layout specs are included verbatim below.
 
 ---
 
@@ -56,16 +56,16 @@ Ask Q5 to lock their easiest refresh habit, then move directly to Q6.
 ## Phase 4: Pick Built-In Mockup Style (or Upload Your Own Inspo), Then Build V1
 
 During **Q6**, show the user they have **3 ready-made visual mockups** inside `03-inspiration/mockups/` PLUS the option to **upload 1 to 2 inspiration screenshots** of their own:
-- **Style 1 (`style-1-soft-bento-morning.png`):** Soft Bento Pastel Morning OS (warm cream `#F7F5F2`, soft rounded cards, sage + warm amber + slate ink)
-- **Style 2 (`style-2-calm-adhd-focus.png`):** Calm ADHD Warm Paper (`#F5F2EB`, max 3 cards above the fold, zero visual noise, collapsed backlog drawer)
-- **Style 3 (`style-3-executive-dark-slate.png`):** Executive Dark Slate Delivery HQ (`#0B1120` control room, KPI strip, Sponsor Decisions, filterable RAID table)
+- **Style 1 (`style-1-dreamy-pastel-cozy.png`):** Super Cute Dreamy Pastel Cozy OS (warm milk graph-paper canvas `#FFF8F3` with blush/lavender/mint glow, serif greeting, completion ring, 7-day pill calendar strip, lofi focus timer)
+- **Style 2 (`style-2-futuristic-cyber-hud.png`):** Super Futuristic Obsidian Cyber HUD (`#040712` nebula backdrop, dark frosted glass cards with specular edge, glowing circular focus core, cyan area telemetry, bottom command bar)
+- **Style 3 (`style-3-luminous-ember-pro.png`):** Ultra-Luxe Luminous Ember Studio (matte obsidian `#08090D` + warm peach-amber gradient hero KPI card, semi-circular milestone gauge, 6-month pill velocity chart)
 - **Option 4 (Upload Your Own Inspo):** Invite them to upload 1 to 2 screenshots of dashboards they love online. Extract a strict **max 3-colour + 1-font design brief** (`03-inspiration/07-design-systems-and-layouts.md`) and refine one element at a time (spacing -> colours -> labels).
-- *(Also note 3 additional text-spec themes live in `03-inspiration/07-design-systems-and-layouts.md`: Swiss Editorial, Warm Paper & Ink, and High-Contrast Terminal.)*
+- *(Also note 3 additional text-spec themes live in `03-inspiration/07-design-systems-and-layouts.md`: Calm ADHD Warm Paper, Swiss Editorial, and High-Contrast Terminal.)*
 
 Then **build V1 immediately** as a clean, self-contained interactive dashboard (Claude Artifact link, ChatGPT/Gemini Canvas, or standalone `dashboard.html` with zero external CDN/build dependencies):
 1. Combine the closest structural blueprint from `03-inspiration/` (`01` through `06`) with their chosen visual style.
 2. Wire in the real inputs they pasted/connected (badge `[YOUR DATA]`) or `05-sample-inputs/` (badge `[SAMPLE DATA]`).
-3. Include a **"How to Refresh Tomorrow"** footer tailored to their Q5 cadence, an optional **Built-In Theme Switcher** (`Soft Bento` / `Calm Warm Paper` / `Dark Slate`) + instant filter/search bar (`prefers-reduced-motion` safe, zero external frameworks), and responsive layout down to `360px` phone screens (so users can save/bookmark it on an iPhone or Android Home Screen).
+3. Include a **"How to Refresh Tomorrow"** footer tailored to their Q5 cadence, an optional **Built-In Theme Switcher** (`Dreamy Pastel` / `Cyber HUD` / `Luminous Ember`) + instant filter/search bar (`prefers-reduced-motion` safe, zero external frameworks), and responsive layout down to `360px` phone screens (so users can save/bookmark it on an iPhone or Android Home Screen).
 
 ---
 
@@ -165,11 +165,11 @@ Present the best-fit sync option based on Q3 and Q4 (from `01-interview/03-daily
 Show the 3 built-in visual mockup options from `03-inspiration/mockups/` plus Option 4 custom screenshot matching:
 
 > **Question 6 of 6: Pick a starting visual look (you can tweak colours or layout right after V1):**
-> 1. **Style 1: Soft Bento Pastel** (`03-inspiration/mockups/style-1-soft-bento-morning.png`: warm cream, sage and amber pills, friendly rounded cards)
-> 2. **Style 2: Calm ADHD Warm Paper** (`03-inspiration/mockups/style-2-calm-adhd-focus.png`: stone paper, huge focus clarity, max 3 cards above the fold)
-> 3. **Style 3: Executive Dark Slate** (`03-inspiration/mockups/style-3-executive-dark-slate.png`: dark boardroom control panel, KPI strip, filterable table)
+> 1. **Style 1: Dreamy Pastel Cozy OS** (`03-inspiration/mockups/style-1-dreamy-pastel-cozy.png`: super cute warm cream graph paper, blush & lavender glow, editorial serif greeting, completion ring, 7-day calendar strip)
+> 2. **Style 2: Obsidian Cyber Command HUD** (`03-inspiration/mockups/style-2-futuristic-cyber-hud.png`: super futuristic dark frosted glassmorphism, glowing violet/cyan nebula, circular velocity core, area sparkline, bottom AI prompt bar)
+> 3. **Style 3: Luminous Ember Studio** (`03-inspiration/mockups/style-3-luminous-ember-pro.png`: ultra-luxe matte obsidian + glowing peach-amber gradient hero card, milestone gauge, stacked pill bars)
 > 4. **Upload Your Own Inspo Screenshots** (drop 1 to 2 screenshots of any dashboard look you love online and I will match its style in max 3 colours and 1 clean font)
-> 5. **Other Built-In Specs** (**Swiss Editorial**, **Warm Paper & Ink**, or **High-Contrast Terminal** from `03-inspiration/07-design-systems-and-layouts.md`)
+> 5. **Extra Calm / Classic Specs** (**Calm ADHD Warm Paper**, **Swiss Editorial**, or **High-Contrast Terminal** from `03-inspiration/07-design-systems-and-layouts.md`)
 
 After Q6, confirm the **Blueprint + Connector Summary** in 4 short lines, build V1 immediately (strictly badging `[SAMPLE DATA]` vs `[YOUR DATA]`), and tell the user how to save/bookmark it on desktop or mobile and refresh it tomorrow.
 
@@ -650,67 +650,69 @@ Connecting an AI assistant to real emails, calendars, and task trackers introduc
 <!-- BEGIN FILE: 03-inspiration/07-design-systems-and-layouts.md -->
 ## Reference File: `03-inspiration/07-design-systems-and-layouts.md`
 
-# Visual Design Systems, Built-In Mockups & Layout Rules
+# Visual Design Systems, Viral Recipes & Built-In Mockups
 
-Visual polish makes you *want* to open your dashboard every morning. Pick **one** of the 3 visual mockups below, upload **1 to 2 inspiration screenshots** of your own (Option 4), or choose one of the 3 extra text-spec systems during Question 6.
+Great dashboards feel calm, intentional, and unmistakably crafted. Avoid generic `#F3F4F6` gray boxes with default `#2563EB` blue buttons: use **one** of the 3 signature styles below (complete with copy-ready CSS surface recipes), **upload 1 to 2 inspiration screenshots** (Option 4), or pick one of the 3 quiet classic specs.
 
 ---
 
 ## Mandatory Build Rules (For Any Chosen Style)
 
-1. **The 3-Colour + 1-Font Brief Rule:** Pretty dashboards come from restraint, not giant prompts. Use at most **3 core colours** (neutral surface, dark ink, and 1 primary accent plus subtle status pills) and **1 clean font family** (`-apple-system` / system sans + `tabular-nums`).
-2. **Contrast & Readability (WCAG 2.2 AA):** All body text and key numbers must maintain at least `4.5:1` contrast against their card surface.
-3. **Mobile & iPhone Home Screen Friendly:** Collapse cleanly from desktop (`1200px+` multi-column grid) down to narrow mobile (`360px` single-column stack) with zero horizontal scrolling.
-4. **Zero Fake KPI Badges:** Always stamp `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header so nobody mistakes demo figures for live numbers.
-5. **Tweak One Element at a Time:** Build V1 cleanly first, then refine step by step (**Spacing -> Colours -> Card Labels**).
-6. **Single-File Delivery:** Generate V1 as a live Artifact/Canvas OR one standalone `dashboard.html` with zero external CDN or build-tool dependencies.
-7. **Built-In Look Switcher & Instant Filter (Recommended Upgrade):** Include a lightweight top-right **Style Toggle** (`Soft Bento` / `Calm Warm Paper` / `Dark Slate`) plus a keyboard-accessible search/filter bar inside single-file V1 builds (`prefers-reduced-motion` friendly, zero frameworks).
+1. **Editorial Serif + Micro-Sans Pairing (Or Crisp Monospace Telemetry):** In cozy/editorial styles, pair an italic-accent serif greeting (`Georgia` / `New York` serif *"Good morning, Maya."*) with tracked-out uppercase sans micro-labels (`11px`, `letter-spacing: 0.12em`). In futuristic/executive dark modes, pair `tabular-nums` sans KPIs with crisp monospace status chips.
+2. **The 3-Colour + 1-Font Restraint:** Use at most **3 core colours** (atmospheric surface, primary ink, and 1 primary accent plus subtle status dots) so nothing clashes.
+3. **Ambient Depth Over Flat Boxes:** Use either a soft radial pastel aura over cream graph paper (Cute Cozy), frosted dark glass over blurred violet/cyan nebula glow (Cyber HUD), or matte obsidian with one luminous gradient focal card (Luminous Ember).
+4. **Contrast, Mobile & Home Screen Friendly:** Maintain `4.5:1` text contrast and collapse cleanly down to `360px` width so users can bookmark it to an iPhone or Android Home Screen.
+5. **Zero Fake KPI Badges:** Always show `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header.
+6. **Single-File Delivery + Built-In Look Switcher:** Deliver V1 cleanly as an Artifact/Canvas or standalone `dashboard.html` with zero external CDN dependencies, an instant filter bar, and an optional top-right style switcher (`prefers-reduced-motion` friendly).
 
 ---
 
-## 3 Visual Mockups Included in This Folder
+## 3 Built-In Signature Styles (Visual Mockups + CSS Recipes)
 
-### Style 1: Soft Bento Pastel Morning OS
-![Style 1: Soft Bento Pastel Morning OS](mockups/style-1-soft-bento-morning.png)
-- **File:** `03-inspiration/mockups/style-1-soft-bento-morning.png`
-- **Palette:** Canvas `#F7F5F2`, Card `#FFFFFF`, Sage `#2E6F5E` / `#E6F3EE`, Warm Amber `#B45309` / `#FEF3E2`, Slate Ink `#1F2937`.
-- **Best for:** Morning Command Centres, personal Life OS, calm daily planning without harsh edges.
+### Style 1 (Super Cute): Dreamy Pastel Cozy OS
+![Style 1 Dreamy Pastel Cozy OS](mockups/style-1-dreamy-pastel-cozy.png)
+- **File:** `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png`
+- **Palette:** Warm cream graph paper `#FFF8F3` (`28px` delicate grid), ambient blurred pastel blobs (`#FBCFE8` blush, `#DDD6FE` lavender, `#FDE68A` butter, `#A7F3D0` mint), frosted cards `rgba(255,255,255,0.84)`, ink `#3D242C`, accent berry `#9D174D`.
+- **Signature Widgets:** Italic serif greeting + giant serif clock (`7:42`), SVG circular completion ring (`75%`), 7-day pill calendar strip, mood chips, 7-day habit dot streak + SVG flame, matcha lofi sprint bar, floating glass bottom dock.
+- **Best for:** Morning Command Centres, personal Life OS, study/habit tracking.
 
-### Style 2: Calm ADHD Warm Paper
-![Style 2: Calm ADHD Warm Paper](mockups/style-2-calm-adhd-focus.png)
-- **File:** `03-inspiration/mockups/style-2-calm-adhd-focus.png`
-- **Palette:** Warm Stone `#F5F2EB`, Crisp Card `#FFFFFF`, Border `#E2DDD2`, Text `#1C1917`, Focus Cobalt `#1D4ED8`.
-- **Best for:** Reducing overwhelm (`max 3` visible zones above the fold, huge clarity on *"Do This First"*, collapsed backlog drawer below).
+### Style 2 (Super Futuristic): Obsidian Cyber Command HUD
+![Style 2 Obsidian Cyber Command HUD](mockups/style-2-futuristic-cyber-hud.png)
+- **File:** `03-inspiration/mockups/style-2-futuristic-cyber-hud.png`
+- **Palette:** Deep pitch obsidian `#040712` with faint `26px` dot grid + blurred radial nebula (`rgba(124,58,237,0.34)` violet + `rgba(6,182,212,0.28)` cyan), dark frosted glass (`rgba(13,19,34,0.72)`, `backdrop-filter: blur(22px)`, `border: 1px solid rgba(255,255,255,0.11)`, top specular `inset 0 1px 0 rgba(255,255,255,0.15)`), cyan `#22D3EE` + neon violet `#A855F7`.
+- **Signature Widgets:** Glowing `"SYNCED: READ-ONLY"` core orb + `Cmd+K` pill, concentric SVG HUD focus core (`84% Sprint Flow`), gradient SVG area velocity sparkline, segmented input progress bars, floating bottom AI command prompt bar with SVG waveform.
+- **Best for:** Power users, multi-stream personal OS, tech/PM builders wanting a sci-fi command deck.
 
-### Style 3: Executive Dark Slate Delivery HQ
-![Style 3: Executive Dark Slate Delivery HQ](mockups/style-3-executive-dark-slate.png)
-- **File:** `03-inspiration/mockups/style-3-executive-dark-slate.png`
-- **Palette:** Canvas `#0B1120`, Card `#111827`, Border `#1F2937`, Text `#F8FAFC`, Cyan Accent `#22D3EE`, Red `#F87171`, Amber `#FBBF24`, Green `#34D399`.
-- **Best for:** Project Delivery HQ, Executive Portfolio Pulse, filterable RAID registers, and high-density tables.
+### Style 3 (Ultra-Luxe Executive): Luminous Ember Studio
+![Style 3 Luminous Ember Studio](mockups/style-3-luminous-ember-pro.png)
+- **File:** `03-inspiration/mockups/style-3-luminous-ember-pro.png`
+- **Palette:** Matte obsidian `#08090D`, graphite bento cards `#13151C` (`border-radius: 22px`, `1px solid rgba(255,255,255,0.08)`), centered white-active floating pill nav, and **1 luminous peach-amber hero card** (`linear-gradient(135deg, #FCEADB 0%, #F5BA90 52%, #DE7E4B 100%)` with deep-espresso ink `#1A1008`).
+- **Signature Widgets:** Semi-circular SVG Milestone Health Gauge (`6 / 8`), luminous hero budget/KPI card with bar sparkline, Sponsor Decisions exception cards, 6-month rounded pill velocity chart, and filterable RAID feed.
+- **Best for:** Project Delivery HQ, Executive Portfolio Pulse, Solo Business & Freelance cash/pipeline hubs.
 
 ---
 
 ## Option 4: Upload Your Own Inspiration Screenshots
 
-Want a custom aesthetic you saw on Threads, Pinterest, or Dribbble?
+Want a custom aesthetic you saved on Threads, Pinterest, or Dribbble?
 1. Upload **1 to 2 screenshots** during Question 6.
-2. Tell your AI: *"Match the layout density and colour mood of these screenshots using max 3 colours and 1 font family. Do NOT copy any fake metrics from the screenshot; wire strictly my own inputs from Phase 2 and label everything clearly."*
+2. Tell your AI: *"Match the layout rhythm, background mood, and colour palette of these screenshots using max 3 colours and 1 font pairing. Never copy fake numbers from the screenshot; wire strictly my real inputs from Phase 2 and tweak spacing, colours, and labels one step at a time."*
 
 ---
 
-## 3 Additional Text-Spec Themes
+## 3 Quiet Classic Text-Spec Themes
 
-### 4. Swiss Editorial
-- **Palette:** Canvas `#F8FAFC`, Card `#FFFFFF`, Border `#CBD5E1` (`1px`, `4px` radius), Ink `#0F172A`, Accent Navy `#1E3A8A`, Alert Vermilion `#C2410C`.
-- **Layout:** Asymmetric `12-column` architectural grid (`8` primary + `4` sidebar) with crisp left accent borders.
+### 4. Calm ADHD Warm Paper
+- **Palette:** Warm Stone `#F5F2EB`, Card `#FFFFFF`, Border `#E2DDD2`, Ink `#1C1917`, Focus Cobalt `#1D4ED8`.
+- **Layout:** Maximum **3 cards above the fold** (`1. Do This First` hero + 15-min sprint box, `2. Next Hard Meetings`, `3. Waiting On`) plus a collapsed backlog drawer below.
 
-### 5. Warm Paper & Ink
-- **Palette:** Canvas `#FAF7F2`, Card `#FFFDF9`, Border `#E7E0D3`, Ink `#292524`, Muted `#78716C`, Ink Navy `#1E3A5F`.
-- **Layout:** Centred `max-width: 1080px` reading-first morning briefing desk layout.
+### 5. Swiss Editorial
+- **Palette:** Canvas `#F8FAFC`, Card `#FFFFFF`, Border `#CBD5E1` (`1px`, `4px` corners), Ink `#0F172A`, Navy `#1E3A8A`, Alert `#C2410C`.
+- **Layout:** Asymmetric `12-column` gallery grid (`8` primary + `4` sidebar) with crisp left accent borders.
 
 ### 6. High-Contrast Terminal
-- **Palette:** Canvas `#09090B`, Card `#18181B`, Border `#3F3F46`, Text `#FAFAFA`, Monospace Accent `#22C55E`, Warning `#FACC15`, Critical `#F87171`.
-- **Layout:** Tight monospace key-value rows with `[PASS]` / `[WARN]` / `[BLOCKED]` inline status tags and instant top search bar.
+- **Palette:** Canvas `#09090B`, Card `#18181B`, Border `#3F3F46`, Text `#FAFAFA`, Green `#22C55E`, Amber `#FACC15`, Red `#F87171`.
+- **Layout:** Tight monospace key-value rows with `[PASS]` / `[WARN]` / `[BLOCKED]` inline status tags and top search bar.
 
 ---
 
@@ -832,7 +834,7 @@ Your first dashboard (`V1`) is meant to evolve through conversation. Paste any s
     `Archive all completed items from this week, flag anything still Waiting On someone for more than 5 days, and generate a clean Monday-ready version of the dashboard.`
 
 11. **Add Built-In 3-Style Theme Switcher + Keyboard Filter:**
-    `Add a clean top-right Theme Switcher toggle (Soft Bento Pastel / Calm ADHD Warm Paper / Executive Dark Slate) plus a fast instant search and filter bar at the top, respecting prefers-reduced-motion with zero external libraries.`
+    `Add a clean top-right Theme Switcher toggle (Dreamy Pastel Cozy / Cyber HUD / Luminous Ember) plus a fast instant search and filter bar at the top, respecting prefers-reduced-motion with zero external libraries.`
 
 ---
 

@@ -28,9 +28,9 @@ If your AI app can read a local folder or Project directory:
 
 WANT TO SEE WHAT THE 3 STYLES LOOK LIKE FIRST?
 Open the 03-inspiration/mockups/ folder on your computer to preview:
-- style-1-soft-bento-morning.png (Soft Bento Pastel Morning OS)
-- style-2-calm-adhd-focus.png (Calm ADHD Warm Paper)
-- style-3-executive-dark-slate.png (Executive Dark Slate Delivery HQ)
+- style-1-dreamy-pastel-cozy.png (Super Cute: Dreamy Pastel Cozy OS)
+- style-2-futuristic-cyber-hud.png (Super Futuristic: Obsidian Cyber HUD)
+- style-3-luminous-ember-pro.png (Ultra-Luxe: Luminous Ember Studio)
 
 Or collect 1 to 2 screenshots of any dashboard design you love online and
 drop them in during Question 6 so your AI matches that look (in 3 colours

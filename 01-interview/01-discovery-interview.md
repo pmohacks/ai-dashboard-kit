@@ -81,10 +81,10 @@ Present the best-fit sync option based on Q3 and Q4 (from `01-interview/03-daily
 Show the 3 built-in visual mockup options from `03-inspiration/mockups/` plus Option 4 custom screenshot matching:
 
 > **Question 6 of 6: Pick a starting visual look (you can tweak colours or layout right after V1):**
-> 1. **Style 1: Soft Bento Pastel** (`03-inspiration/mockups/style-1-soft-bento-morning.png`: warm cream, sage and amber pills, friendly rounded cards)
-> 2. **Style 2: Calm ADHD Warm Paper** (`03-inspiration/mockups/style-2-calm-adhd-focus.png`: stone paper, huge focus clarity, max 3 cards above the fold)
-> 3. **Style 3: Executive Dark Slate** (`03-inspiration/mockups/style-3-executive-dark-slate.png`: dark boardroom control panel, KPI strip, filterable table)
+> 1. **Style 1: Dreamy Pastel Cozy OS** (`03-inspiration/mockups/style-1-dreamy-pastel-cozy.png`: super cute warm cream graph paper, blush & lavender glow, editorial serif greeting, completion ring, 7-day calendar strip)
+> 2. **Style 2: Obsidian Cyber Command HUD** (`03-inspiration/mockups/style-2-futuristic-cyber-hud.png`: super futuristic dark frosted glassmorphism, glowing violet/cyan nebula, circular velocity core, area sparkline, bottom AI prompt bar)
+> 3. **Style 3: Luminous Ember Studio** (`03-inspiration/mockups/style-3-luminous-ember-pro.png`: ultra-luxe matte obsidian + glowing peach-amber gradient hero card, milestone gauge, stacked pill bars)
 > 4. **Upload Your Own Inspo Screenshots** (drop 1 to 2 screenshots of any dashboard look you love online and I will match its style in max 3 colours and 1 clean font)
-> 5. **Other Built-In Specs** (**Swiss Editorial**, **Warm Paper & Ink**, or **High-Contrast Terminal** from `03-inspiration/07-design-systems-and-layouts.md`)
+> 5. **Extra Calm / Classic Specs** (**Calm ADHD Warm Paper**, **Swiss Editorial**, or **High-Contrast Terminal** from `03-inspiration/07-design-systems-and-layouts.md`)
 
 After Q6, confirm the **Blueprint + Connector Summary** in 4 short lines, build V1 immediately (strictly badging `[SAMPLE DATA]` vs `[YOUR DATA]`), and tell the user how to save/bookmark it on desktop or mobile and refresh it tomorrow.
