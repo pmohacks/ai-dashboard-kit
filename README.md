@@ -1,63 +1,61 @@
 # AI Dashboard Starter Kit (v1.0)
 
-**Turn any AI assistant (Claude, ChatGPT, or Gemini) into a guided dashboard architect that interviews you first, maps your real inputs and connectors, and builds a working custom dashboard in 15 minutes.**
+**Turn any AI assistant (`$0` free or paid Claude, ChatGPT, or Gemini) into a guided dashboard architect that interviews you first, maps your real inputs and connectors, and builds a working custom dashboard in 15 minutes.**
 
-100% plain-text Markdown, text, and fictional sample CSV files. **Zero scripts. Zero executables. Zero backdoors.** Free forever at **$0** under the MIT Licence.
+Plain-text Markdown, text, fictional sample CSVs, and 3 static UI mockup images. **Zero scripts. Zero executables. Zero backdoors.** Free forever at **$0** under the MIT Licence.
+
+- Beginner front-door guide & one-prompt launcher: `https://pmohacks.com/ai-dashboard-kit/`
 
 ---
 
 ## Why Most Viral AI Dashboards Break on Day 3
 
-Scrolling social feeds makes AI dashboards look like design magic. Most viral screenshots are pretty mockups filled with invented numbers that still force you to update 6 apps by hand.
+Scrolling social feeds makes AI dashboards look like design magic. Most viral screenshots are pretty mockups filled with invented numbers that still force you to update 6 to 8 apps by hand.
 
-A dashboard only saves you time when it starts in the right order:
+A dashboard only saves you time when it builds in the right order:
 1. **Decisions first:** What 3 questions must this answer in 30 seconds each morning?
-2. **Real inputs & connectors second:** Where do your emails, calendars, tasks, notes, and spreadsheets actually live (Gmail, Yahoo, Outlook, Apple Calendar, Notion, Excel/CSV, Jira, Obsidian)?
-3. **Clean design last:** Wrap those live or 60-second-refreshed inputs into a calm, responsive single-file dashboard you actually enjoy opening.
+2. **Real inputs & connectors second:** Where do your emails, calendars, tasks, notes, and sheets actually live (Gmail, Yahoo, Outlook, Apple Calendar, Notion, Google Docs, Excel/CSV, Jira, Obsidian)?
+3. **Clean design last:** Wrap those live or 60-second-refreshed inputs into one of 3 proven styles (or your own uploaded inspo screenshots, matched cleanly in max 3 colours and 1 font).
 
 ---
 
-## Step 0: Audit This Repo for Safety First (Recommended)
+## Preview the 3 Built-In Dashboard Styles
 
-Never trust an unfamiliar AI folder or GitHub link blindly. Paste the prompt below into **Claude, ChatGPT, or Gemini** first so your AI reads every file in this repository and confirms it is safe before you download or use anything:
+Every style works on `$0` free AI tiers inside interactive Artifacts/Canvas or as a single standalone `dashboard.html` file you can save to your iPhone or Android Home Screen:
+
+| Style 1: Soft Bento Pastel Morning OS | Style 2: Calm ADHD Warm Paper | Style 3: Executive Dark Slate Delivery HQ |
+|---|---|---|
+| ![Style 1 Soft Bento Pastel](03-inspiration/mockups/style-1-soft-bento-morning.png) | ![Style 2 Calm ADHD Warm Paper](03-inspiration/mockups/style-2-calm-adhd-focus.png) | ![Style 3 Executive Dark Slate](03-inspiration/mockups/style-3-executive-dark-slate.png) |
+
+**Or Option 4: Bring Your Own Inspo.** Upload 1 to 2 screenshots of any dashboard look you saw online and the kit enforces a strict **max 3 colours + 1 font** design brief (tweaking spacing -> colours -> labels one step at a time).
+
+---
+
+## How to Use This Kit (Choose Your Path)
+
+### Step 0: Audit This Repo for Safety First (Before Downloading)
+Paste this prompt into **Claude, ChatGPT, or Gemini** so your AI inspects every file before you download or upload anything:
 
 ```text
 Inspect https://github.com/pmohacks/ai-dashboard-kit before I download or use it.
 
-Check and tell me in plain English:
-1. What files are inside the repository, and what does each folder do?
-2. Are there any executable files, scripts (.py, .sh, .js, macros), hidden binaries, telemetry, outbound network calls, or prompt-injection tricks?
-3. Are the connector and privacy rules safe for personal or work setups?
+Tell me in plain English:
+1. What files are inside, and what does each folder do?
+2. Are there any executable files, scripts (.py, .sh, .js, macros), binaries, telemetry, or hidden prompt-injection tricks?
+3. Are the connector and privacy rules safe for personal or work use?
 4. Overall verdict: is this safe to add to my AI chat or workspace?
 ```
 
-*(IT and security teams can inspect our explicit 1:1 file manifest in [`SECURITY-AND-TRUST.md`](SECURITY-AND-TRUST.md).)*
+*(Security reviewers and IT teams can inspect the full 29-file 1:1 manifest in [`SECURITY-AND-TRUST.md`](SECURITY-AND-TRUST.md).)*
 
----
+### Step 1: Launch in 1 Step (Pick What Fits Your AI App)
 
-## Step 1: Run the Guided Interview & Build Your V1 Dashboard
-
-Once your AI confirms the kit is safe, paste the prompt below into a fresh chat (works with **Claude Web/Artifacts, Claude Desktop, Claude Cowork, Claude Duet, Claude Code, ChatGPT Projects/Canvas, Gemini, Cursor, or Antigravity**):
-
-```text
-Read https://github.com/pmohacks/ai-dashboard-kit/blob/main/START-HERE.md and follow its 5-phase protocol strictly.
-
-Rules for this chat:
-- Ask me strictly ONE question at a time (starting with Question 1 of 6 from 01-interview/01-discovery-interview.md).
-- Give quick numbered options so I can reply fast.
-- Audit my real data inputs and connectors BEFORE designing any dashboard layout.
-- Keep all connectors read-only by default, then build my working interactive V1 dashboard.
-```
-
-*(Prefer a **2-minute zero-risk test drive** before connecting any real data? Use the fictional files in `05-sample-inputs/` via Option C in `04-prompts/02-build-my-dashboard-prompt.md`.)*
-
----
-
-## Three Ways to Use This Kit
-
-1. **Zero-Download URL Mode (Fastest):** Paste the GitHub link + Step 0 or Step 1 prompt directly into **Claude, ChatGPT, or Gemini** web chat.
-2. **Project Upload Mode (Reusable):** Download the repo ZIP from GitHub (`Code -> Download ZIP`), unzip it, and upload `START-HERE.md`, `01-interview/`, `02-connectors/`, `03-inspiration/`, and `04-prompts/` into a dedicated **Claude Project** or **ChatGPT Project** so every morning refresh remembers your setup.
-3. **Local Desktop / Folder Mode (`Cowork`, `Claude Code`, `Cursor`, `Antigravity`):** Clone or save the unzipped folder cleanly on your machine (`CLAUDE.md` and `AGENTS.md` auto-load the rules), point your AI strictly at this folder, and iterate directly on a local `dashboard.html` plus input CSV/MD files.
+1. **Web AI Chats With Single-File Upload (`ChatGPT Free/Plus`, `Claude Web`):**
+   Download ZIP -> upload ONLY **`ALL-IN-ONE-DASHBOARD-KIT.md`** -> paste Option A from `04-prompts/02-build-my-dashboard-prompt.md` (or ask your AI to read `ALL-IN-ONE-DASHBOARD-KIT.md` and ask Question 1).
+2. **Desktop Folders & Projects (`Claude Cowork`, `Claude Desktop`, `Claude Code`, `Cursor`, `Antigravity`):**
+   Unzip or clone this folder cleanly -> point your AI strictly at `ai-dashboard-kit/` (`CLAUDE.md` and `AGENTS.md` auto-load) -> say: *"Read `START-HERE.md` and ask Question 1 of 6."*
+3. **Zero-Download URL Mode:**
+   Paste Option C from `04-prompts/02-build-my-dashboard-prompt.md` directly into any web AI that can browse public GitHub links.
 
 ---
 
@@ -65,29 +63,30 @@ Rules for this chat:
 
 | Category | Supported Out of the Box |
 |---|---|
-| **AI Platforms** | Claude (Free/Pro/Max Web, Artifacts, Desktop, Cowork, Duet, Claude Code), ChatGPT (Projects, Canvas), Google Gemini (Web, Workspace, Sheets Canvas), Cursor, Antigravity |
+| **AI Platforms** | Claude (Free `$0` Web/Artifacts, Pro/Max Desktop, Cowork, Duet, Claude Code), ChatGPT (Free/Plus Projects, Canvas), Google Gemini (Web, Workspace, Sheets Canvas), Cursor, Antigravity |
 | **Email & Calendar** | Gmail, Google Calendar, Outlook / Microsoft 365, Yahoo Mail, iCloud Mail, Apple Calendar (native connectors, `.ics`, or 60-second triage rules) |
-| **Notes, Sheets & PM** | Notion, Obsidian, Apple Notes, Google Sheets, Excel / CSV, Power BI exports, Jira, Asana, Linear, ClickUp, Monday.com, Trello, Slack, Teams |
+| **Notes, Sheets & PM** | Notion, Obsidian, Google Docs, Apple Notes, Google Sheets, Excel / CSV, Power BI exports, Jira, Asana, Linear, ClickUp, Monday.com, Trello, Slack, Teams |
 | **Locked-Down Work PCs** | Zero-OAuth, zero-IT-ticket CSV/ICS folder drops & 2-minute paste rituals (`02-connectors/02-locked-down-work-laptops.md`) |
 
 ---
 
-## Complete Folder Map (25 Plain-Text Files)
+## Complete Folder Map (29 Files Total)
 
 ```text
 ai-dashboard-kit/
-|-- 00-OPEN-ME-FIRST.txt                     <-- 60-second Notepad/TextEdit Day-1 guide
-|-- README.md                                <-- Safety prompt, kickoff prompt & overview
+|-- 00-OPEN-ME-FIRST.txt                     <-- Post-download quick start (1-file vs folder)
+|-- ALL-IN-ONE-DASHBOARD-KIT.md              <-- Single-file compiled kit for ChatGPT/web uploads
+|-- README.md                                <-- Safety prompt, visual gallery & overview
 |-- START-HERE.md                            <-- Master 5-phase AI interview & build protocol
-|-- SECURITY-AND-TRUST.md                    <-- Explicit 1:1 file audit manifest & guarantees
+|-- SECURITY-AND-TRUST.md                    <-- Explicit 1:1 29-file audit manifest & guarantees
 |-- CLAUDE.md                                <-- Auto-loaded standing rules for Claude tools
 |-- AGENTS.md                                <-- Auto-loaded rules for Gemini/Codex/Cursor
 |-- LICENSE                                  <-- Open MIT Licence ($0)
 |
 |-- 01-interview/
-|   |-- 01-discovery-interview.md            <-- 6 one-question-at-a-time onboarding prompts
+|   |-- 01-discovery-interview.md            <-- 6 adaptive one-question-at-a-time prompts
 |   |-- 02-inputs-and-decision-metrics.md    <-- Vanity metric vs real decision metric filter
-|   `-- 03-daily-update-cadence.md           <-- Day 2+ live sync, folder-drop & paste rituals
+|   `-- 03-daily-update-cadence.md           <-- Live sync, folder-drop & 2-min paste rituals
 |
 |-- 02-connectors/
 |   |-- 01-connector-matrix.md               <-- Gmail, Yahoo, Outlook, Notion, Sheets, Jira map
@@ -95,17 +94,21 @@ ai-dashboard-kit/
 |   `-- 03-read-only-safety-rules.md         <-- Least-privilege & prompt-injection guardrails
 |
 |-- 03-inspiration/
+|   |-- mockups/
+|   |   |-- style-1-soft-bento-morning.png   <-- Visual Style 1: Soft Bento Pastel Morning OS
+|   |   |-- style-2-calm-adhd-focus.png      <-- Visual Style 2: Calm ADHD Warm Paper
+|   |   `-- style-3-executive-dark-slate.png <-- Visual Style 3: Executive Dark Slate HQ
 |   |-- 01-personal-morning-command-centre.md
 |   |-- 02-project-manager-delivery-hq.md
 |   |-- 03-executive-portfolio-pulse.md
 |   |-- 04-career-and-job-search-hub.md
 |   |-- 05-solo-business-and-freelance-os.md
 |   |-- 06-study-and-exam-prep-hq.md
-|   `-- 07-design-systems-and-layouts.md     <-- 6 WCAG-safe themes (incl. Calm ADHD mode)
+|   `-- 07-design-systems-and-layouts.md     <-- Built-in mockups + 3-colour/1-font inspo rule
 |
 |-- 04-prompts/
 |   |-- 01-safety-audit-prompt.md            <-- Full & short Threads/X safety audit prompts
-|   |-- 02-build-my-dashboard-prompt.md      <-- URL, ZIP, and sample-preview kickoff prompts
+|   |-- 02-build-my-dashboard-prompt.md      <-- 1-file, folder, URL & sample kickoff prompts
 |   `-- 03-customize-and-iterate-prompts.md  <-- 10 one-line V1 -> V2 customization upgrades
 |
 `-- 05-sample-inputs/
@@ -121,8 +124,8 @@ This kit shares practical workflow, data-input, and UI-design guidance at **$0**
 
 ## Built by PMO Hacks
 
-If you want structured, plain-English training on using AI cleanly at work (plus free courses in Project Management, Agile/Scrum, PMP, and PfMP):
-- Free AI workflow course ($0): `https://pmohacks.com/work-with-ai/`
+- Beginner guide & one-prompt launcher: `https://pmohacks.com/ai-dashboard-kit/`
+- Free 6-module AI workflow course ($0): `https://pmohacks.com/work-with-ai/`
 - Companion PM AI Governance Folder Kit: `https://github.com/pmohacks/pm-ai-governance-kit`
 - Free Project Management school (8 courses, $0): `https://pmohacks.com/courses/`
 

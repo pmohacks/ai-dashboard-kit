@@ -4,6 +4,19 @@ Your dashboard only stays useful on Day 7 if refreshing it takes under two minut
 
 ---
 
+## Beginner FAQ (Answered Plainly)
+
+### "What is a dashboard actually for?"
+Instead of opening 6 tabs every morning (email, calendar, spreadsheets, sticky notes, task board) and trying to hold everything in your head, a dashboard puts **3 things on one calm screen**: what needs your decision today, what is scheduled, and who is waiting on you.
+
+### "Can I build and use one on a `$0` free AI plan?"
+**Yes.** Every `$0` free tier (`Claude Free` Artifacts, `ChatGPT Free` Canvas, `Gemini`) can generate an interactive, shareable dashboard right in your browser using **Tier 2** (uploaded CSV/Excel/Markdown) or **Tier 3** (a 60-second pasted morning list). You can also download the single HTML output or bookmark an Artifact link to your iPhone or Android Home Screen so it opens like a lightweight personal app.
+
+### "Do I have to pay or install connectors to avoid updating 8 apps by hand?"
+Paid subscriptions and desktop workspace apps unlock native connectors (Gmail, Google Calendar, Notion, Jira, Google Drive) and local folder reading (`Cowork`, `Claude Code`, `Cursor`, `Antigravity`). If you stay on a free plan or locked-down corporate laptop, **Tier 2** (one Monday CSV export) gives you almost the exact same zero-retyping workflow for `$0`.
+
+---
+
 ## First: Which Tier Should You Pick?
 
 - **Tier 1 (Live Native Connectors / MCPs):** Best for personal **Gmail, Google Calendar, Notion, Slack, Jira, Google Drive, or Local Folders** when your AI subscription supports built-in integrations or local workspace access (Claude Pro/Max Desktop, Cowork, Claude Duet, Claude Code, ChatGPT Connectors, Gemini Workspace).
@@ -38,16 +51,9 @@ Your dashboard only stays useful on Day 7 if refreshing it takes under two minut
 
 | Source App | Best Connection Pattern | Common Question Answered |
 |---|---|---|
-| **Google Sheets** | Native Google Drive/Sheets connector OR Gemini *"Create a canvas"* inside Sheets | Live budget, pipeline, application tracker, or habit rows |
-| **Excel / CSV** | Upload CSV/XLSX straight into Claude Artifacts, ChatGPT Canvas, or local Cowork/Code folder | *"Do I need Power BI?"* Use Excel/CSV + AI when you want plain-English actions, filters, and quick scenario checks without BI server overhead; export summary CSVs from Power BI if IT mandates BI |
-| **Notion** | Official read-only Notion connector in Claude/ChatGPT or database CSV export | Projects database, content queue, CRM, reading list |
+| **Google Sheets & Docs** | Native Google Drive/Sheets connector, Gemini *"Create a canvas"* in Sheets, or Docs as lightweight saved storage | Live budget, pipeline, application tracker, or habit rows |
+| **Excel / CSV / Calculators** | Upload CSV/XLSX straight into Claude Artifacts, ChatGPT Canvas, or local Cowork/Code folder | *"Do I need Power BI?"* Use Excel/CSV + AI for fast personal decision screens and calculators without BI server setup; export summary CSVs from Power BI if IT mandates BI |
+| **Notion** | Official read-only Notion connector in Claude/ChatGPT or database CSV export | Popular backend for personal "Life OS" / Close-The-Tabs dashboards & databases |
 | **Obsidian / Local Folders** | Point Claude Desktop, Claude Cowork, Claude Code, Cursor, or Antigravity strictly at ONE clean folder | Eliminates copying notes across 8 apps; AI reads `.md` files directly |
 | **Apple Notes** | Quick copy-paste of pinned "Brain Dump" note or macOS Shortcut export to `.md` | Fast ADHD morning check-in |
 | **Jira / Asana / Linear / Trello / ClickUp** | Official read-only integration (Claude/ChatGPT) OR weekly redacted CSV export (`Key, Summary, Owner, Status, Due`) | Prevents manually updating 8 systems by hand; keep CSV columns minimal |
-
----
-
-## Free vs Paid AI Plan Expectations (Plain Truth)
-
-- **Free Plans (`Claude Free`, `ChatGPT Free`, `Gemini`):** Can build gorgeous working single-file interactive dashboards right inside Artifacts/Canvas using **Tier 2** (uploaded CSV/MD) or **Tier 3** (morning paste) without paying a cent.
-- **Paid Plans (`Claude Pro/Max`, `ChatGPT Plus`, `Gemini Advanced`) & Desktop/Cowork/Code:** Unlock persistent Projects, built-in OAuth connectors (Gmail, Calendar, Drive, Notion, Slack), local folder reading (`Cowork` / `Claude Code`), and scheduled routines (`Claude Duet` / scheduled briefs).

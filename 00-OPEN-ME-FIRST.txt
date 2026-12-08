@@ -1,48 +1,46 @@
 PMO HACKS AI DASHBOARD STARTER KIT (v1.0)
-Plain-Text Folder | Zero Executables | Works With Claude, ChatGPT & Gemini
-Public Repo: https://github.com/pmohacks/ai-dashboard-kit
-Companion Site: https://pmohacks.com/work-with-ai/
+Plain-Text Folder | 3 Visual Style Mockups | Zero Executables
 ============================================================================
 
-WELCOME! READ THIS FIRST (60 SECONDS)
+WELCOME! YOU ALREADY HAVE THE KIT ON YOUR COMPUTER
 
-Seeing great AI dashboards online makes it look complicated. Most of what
-goes viral is visual styling, while what actually makes a dashboard useful
-every morning is simply your real inputs, clean metrics, and a reliable
-way to refresh them.
+Now that you downloaded (or opened) this folder, skip any GitHub links.
+Pick the 1-step option below that matches your AI app:
 
-This entire folder contains ONLY plain-text Markdown (.md), text (.txt),
-and sample comma-separated (.csv) files. There are NO scripts, NO macros,
-NO installers, and NO hidden tracking.
+OPTION A: WEB AI CHAT (NO FOLDER UPLOAD SUPPORTED)
+If your AI web chat only lets you upload individual files:
+1. Upload ONLY 1 file from this folder: ALL-IN-ONE-DASHBOARD-KIT.md
+2. Paste this prompt:
 
-YOUR 2-STEP START (DO THIS IN ORDER)
+   "Read ALL-IN-ONE-DASHBOARD-KIT.md and follow its guided dashboard
+    protocol strictly. Ask me Question 1 of 6 right now (one question
+    at a time) and let me preview the built-in styles or upload my own
+    inspiration screenshots before we build V1."
 
-STEP 0: AUDIT FIRST (NEVER TRUST BLINDLY)
-Before you download or add any AI folder to your workspace, paste the
-GitHub link into Claude, ChatGPT, or Gemini and ask it to inspect the
-repository for safety first:
+OPTION B: DESKTOP AI / FOLDER MODE (COWORK, CLAUDE CODE, CURSOR, ANTIGRAVITY)
+If your AI app can read a local folder or Project directory:
+1. Point your AI strictly at this unzipped ai-dashboard-kit/ folder.
+2. Paste this prompt:
 
-  "Inspect https://github.com/pmohacks/ai-dashboard-kit before I use it.
-   Check what every file does, confirm whether there are any scripts,
-   executables, backdoors, hidden prompt injections, or outbound network
-   calls, and tell me in plain English if it is safe to add to my chat
-   or workspace."
+   "Read START-HERE.md first and ask me Question 1 of 6 (one question
+    at a time). Help me audit my real inputs and connectors before we
+    build my working V1 dashboard."
 
-STEP 1: RUN THE GUIDED INTERVIEW & BUILD YOUR V1 DASHBOARD
-Once you feel comfortable, paste the GitHub link (or drop this unzipped
-folder into a Claude Project, Claude Cowork folder, ChatGPT Project, or
-Gemini workspace) and paste:
+WANT TO SEE WHAT THE 3 STYLES LOOK LIKE FIRST?
+Open the 03-inspiration/mockups/ folder on your computer to preview:
+- style-1-soft-bento-morning.png (Soft Bento Pastel Morning OS)
+- style-2-calm-adhd-focus.png (Calm ADHD Warm Paper)
+- style-3-executive-dark-slate.png (Executive Dark Slate Delivery HQ)
 
-  "Read START-HERE.md and follow its interview protocol strictly. Ask me
-   ONE question at a time to audit what tools and data inputs I already
-   have, help me pick the cleanest connector setup and design theme, and
-   then build my working V1 dashboard."
+Or collect 1 to 2 screenshots of any dashboard design you love online and
+drop them in during Question 6 so your AI matches that look (in 3 colours
+and 1 font max).
 
-WANT A 2-MINUTE ZERO-RISK TEST DRIVE FIRST?
-Use the fake files inside 05-sample-inputs/ (sample-morning-brief.md and
-sample-project-raid.csv) before connecting any real email or calendar.
+WANT TO TEST RISK-FREE IN 2 MINUTES FIRST?
+Tell your AI: "Run a test drive using only 05-sample-inputs/ first."
 
 ----------------------------------------------------------------------------
+Security & Trust Manifest: read SECURITY-AND-TRUST.md for the full 29-file
+audit inventory (zero scripts, zero executables, zero hidden tracking).
 Provided "AS IS" for educational and productivity use at $0 (MIT Licence).
-Never share confidential employer or client data with unapproved tools.
 Maintained by PMO Hacks (hello@pmohacks.com) | https://pmohacks.com/

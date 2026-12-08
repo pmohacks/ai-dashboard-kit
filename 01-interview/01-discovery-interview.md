@@ -16,9 +16,9 @@ Ask the user:
 > 4. **Job Search & Career Pivot Hub** (applications, follow-up timers, interviews, outreach)
 > 5. **Solo Business / Freelance OS** (client deliverables, unpaid invoices, leads, deep work)
 > 6. **Study & Exam Prep HQ** (countdown, weak topics, mock trend, daily streak)
-> 7. **Test drive first with sample data** (zero setup, 2-minute live preview)
+> 7. **2-minute test drive first with sample data** (zero setup, preview styles safely first)
 
-*(If the user picks `7`, jump straight to Q6 for visual theme using `05-sample-inputs/`, build a sample V1, and then ask Q1 to tailor for their real life.)*
+*(If the user picks `7`, jump straight to Q6 to pick a visual style, build a sample V1 using `05-sample-inputs/`, and then return to Q1 to tailor for their real life.)*
 
 ---
 
@@ -44,11 +44,11 @@ Ask:
 > 1. Gmail or Google Calendar
 > 2. Outlook / Microsoft 365 / Teams
 > 3. Yahoo Mail, iCloud Mail, or Apple Calendar / Reminders / Notes
-> 4. Notion, Obsidian, or plain folders on my computer
-> 5. Google Sheets, Excel, or CSV exports
+> 4. Notion, Obsidian, Google Docs, or plain folders on my computer
+> 5. Google Sheets, Excel, Power BI exports, or CSV files
 > 6. Jira, Asana, Linear, ClickUp, Monday.com, or Trello
 > 7. Slack
-> 8. It is mostly in my head / scattered sticky notes / voice notes right now
+> 8. Mostly in my head / scattered sticky notes / voice memos right now
 
 ---
 
@@ -57,9 +57,9 @@ Ask:
 Ask:
 
 > **Question 4 of 6: Which AI setup are you using, and are there IT restrictions?**
-> 1. **Claude** (Web, Desktop, Cowork, or Claude Code) on a personal computer
-> 2. **ChatGPT** (Web/Desktop/Projects) on a personal computer
-> 3. **Gemini** (Web/Workspace/Antigravity) on a personal computer
+> 1. **Claude Free** (Web / Artifacts, `$0` plan)
+> 2. **Claude Pro / Desktop / Cowork / Duet / Claude Code** on a personal computer
+> 3. **ChatGPT or Gemini** (Free or Paid) on a personal computer
 > 4. **Approved work AI on a locked-down company laptop** (OAuth/MCP connectors restricted)
 > 5. Something else (tell me what you have open)
 
@@ -70,22 +70,21 @@ Ask:
 Present the best-fit sync option based on Q3 and Q4 (from `01-interview/03-daily-update-cadence.md` and `02-connectors/01-connector-matrix.md`) and ask:
 
 > **Question 5 of 6: Which daily refresh style feels easiest for you to stick with?**
-> 1. **Live Read-Only Connectors** (AI pulls straight from Gmail, Calendar, Notion, Jira, or local files when you open the chat)
+> 1. **Live Read-Only Connectors** (AI pulls from Gmail, Calendar, Notion, Jira, or local files when you open the chat)
 > 2. **Drop-a-File Refresh** (export a fresh CSV / `.ics` or drop notes into one folder each morning or Monday)
-> 3. **2-Minute Morning Paste** (zero setup: paste today's messy inbox/notes/voice memo and hit go)
+> 3. **2-Minute Morning Paste** (works on every `$0` free plan: paste 6 lines or a quick voice memo and hit go)
 
 ---
 
-## Question 6: Pick Your Visual Style
+## Question 6: Pick a Built-In Visual Style (or Upload Your Own Inspo)
 
-Show the 6 named visual systems from `03-inspiration/07-design-systems-and-layouts.md` and ask:
+Show the 3 built-in visual mockup options from `03-inspiration/mockups/` plus Option 4 custom screenshot matching:
 
-> **Question 6 of 6: Which look feels best to your eyes every morning?**
-> 1. **Calm ADHD Single-Focus** (warm stone paper, huge clarity, max 3 to 4 focal zones, zero clutter)
-> 2. **Swiss Editorial** (crisp white gallery layout, sharp borders, navy and vermilion accents)
-> 3. **Executive Dark Slate** (charcoal boardroom view, cyan and amber highlights, clean KPI density)
-> 4. **Warm Paper & Ink** (cream stationery aesthetic, calm reading typography, journal-meets-briefing)
-> 5. **Soft Bento Studio** (rounded modular tiles, soft pastel status pills, modern Apple-style feel)
-> 6. **High-Contrast Terminal** (monospace crisp lines, instant scannability, zero decorative fluff)
+> **Question 6 of 6: Pick a starting visual look (you can tweak colours or layout right after V1):**
+> 1. **Style 1: Soft Bento Pastel** (`03-inspiration/mockups/style-1-soft-bento-morning.png`: warm cream, sage and amber pills, friendly rounded cards)
+> 2. **Style 2: Calm ADHD Warm Paper** (`03-inspiration/mockups/style-2-calm-adhd-focus.png`: stone paper, huge focus clarity, max 3 cards above the fold)
+> 3. **Style 3: Executive Dark Slate** (`03-inspiration/mockups/style-3-executive-dark-slate.png`: dark boardroom control panel, KPI strip, filterable table)
+> 4. **Upload Your Own Inspo Screenshots** (drop 1 to 2 screenshots of any dashboard look you love online and I will match its style in max 3 colours and 1 clean font)
+> 5. **Other Built-In Specs** (**Swiss Editorial**, **Warm Paper & Ink**, or **High-Contrast Terminal** from `03-inspiration/07-design-systems-and-layouts.md`)
 
-After Q6, confirm the **Blueprint + Connector Summary** in 4 lines, build V1 immediately, and give clear instructions for refreshing it tomorrow.
+After Q6, confirm the **Blueprint + Connector Summary** in 4 short lines, build V1 immediately (strictly badging `[SAMPLE DATA]` vs `[YOUR DATA]`), and tell the user how to save/bookmark it on desktop or mobile and refresh it tomorrow.
