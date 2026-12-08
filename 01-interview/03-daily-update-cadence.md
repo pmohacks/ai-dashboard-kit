@@ -1,6 +1,6 @@
 # Daily Update Cadence: How to Keep Your Dashboard Alive After Day 1
 
-Most AI dashboards die on Day 3 because refreshing them feels harder than just opening your email. Pick one sustainable cadence during Q5 so updating stays effortless.
+Most AI dashboards die on Day 3 because refreshing them feels harder than just opening your email. Pick one sustainable cadence during Step 2 so updating stays effortless.
 
 ---
 

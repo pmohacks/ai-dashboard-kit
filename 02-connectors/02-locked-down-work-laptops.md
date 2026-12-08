@@ -20,7 +20,7 @@ Before pasting ANY company data into ANY AI tool:
 
 ### 2. Calendar Snapshot (`.ics` or Text Copy)
 - **Works with:** Outlook, Google Calendar, Apple Calendar.
-- **How:** Switch your calendar to **Agenda / Schedule view** for the next 3 days, select and copy the text (`Ctrl+A` / `Cmd+A` on the list or `Export .ics`), or run a quick approved script locally to print just `Time | Title`. Paste those lines directly into your morning prompt.
+- **How:** Switch your calendar to **Agenda / Schedule view** for today and tomorrow, drag-select **just those visible upcoming rows** (avoid `Cmd+A` / `Ctrl+A` so you do not copy weeks of historical clutter) or export a 1-week `.ics`, and paste cleanly into your morning prompt.
 
 ### 3. The 60-Second Inbox Triage Summary
 - **Works with:** Corporate Outlook, Yahoo, locked-down webmail.

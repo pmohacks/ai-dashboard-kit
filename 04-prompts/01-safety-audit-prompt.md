@@ -21,5 +21,5 @@ Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-
 ## Short Social-Reply Version (For Threads, X, LinkedIn)
 
 ```text
-Before adding anything, paste https://pmohacks.com/ai-dashboard-kit/ into your AI and ask: "Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first: confirm zero scripts or backdoors and tell me if it is safe." Once confirmed, ask it to read ALL-IN-ONE-DASHBOARD-KIT.md and walk you through Question 1.
+Before adding anything, paste https://pmohacks.com/ai-dashboard-kit/ into your AI and ask: "Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first: confirm zero scripts or backdoors and tell me if it is safe." Once confirmed, ask it to read ALL-IN-ONE-DASHBOARD-KIT.md and walk you through Step 1 of 3.
 ```

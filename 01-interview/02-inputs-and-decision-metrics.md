@@ -1,6 +1,6 @@
 # Inputs & Decision Metrics Catalog
 
-A dashboard earns its place when every widget answers a **decision** instead of displaying **vanity clutter**. Use this table during Q2 of the interview to filter out useless decorations and focus on actionable inputs.
+A dashboard earns its place when every widget answers a **decision** instead of displaying **vanity clutter**. Use this table during Step 1 of the interview to filter out useless decorations and focus on actionable inputs.
 
 ---
 

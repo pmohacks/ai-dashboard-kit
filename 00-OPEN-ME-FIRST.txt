@@ -9,22 +9,31 @@ Pick the 1-step option below that matches your AI app:
 
 OPTION A: WEB AI CHAT (NO FOLDER UPLOAD SUPPORTED)
 If your AI web chat only lets you upload individual files:
-1. Upload ONLY 1 file from this folder: ALL-IN-ONE-DASHBOARD-KIT.md
+1. Upload ONLY 1 raw Markdown file from this folder: ALL-IN-ONE-DASHBOARD-KIT.md
 2. Paste this prompt:
 
    "Read ALL-IN-ONE-DASHBOARD-KIT.md and follow its guided dashboard
-    protocol strictly. Ask me Question 1 of 6 right now (one question
+    protocol strictly. Start with Step 1 of 3 right now (one quick step
     at a time) and let me preview the built-in styles or upload my own
     inspiration screenshots before we build V1."
 
 OPTION B: DESKTOP AI / FOLDER MODE (COWORK, CLAUDE CODE, CURSOR, ANTIGRAVITY)
 If your AI app can read a local folder or Project directory:
-1. Point your AI strictly at this unzipped ai-dashboard-kit/ folder.
-2. Paste this prompt:
+1. Keep this kit inside its own isolated ai-dashboard-kit/ subfolder.
+   Never overwrite an existing project's root CLAUDE.md or AGENTS.md.
+2. Point your AI strictly at this ai-dashboard-kit/ folder.
+3. Paste this prompt:
 
-   "Read START-HERE.md first and ask me Question 1 of 6 (one question
+   "Read START-HERE.md first and start Step 1 of 3 (one quick step
     at a time). Help me audit my real inputs and connectors before we
     build my working V1 dashboard."
+
+AVOID THESE 3 COMMON TRAPS
+1. Never upload BOTH ALL-IN-ONE-DASHBOARD-KIT.md and the 29 individual files
+   into the same AI Project (causes 2x duplicate instructions).
+2. Never Save-as-PDF (Cmd+P) on GitHub and upload the PDF; upload the
+   raw ALL-IN-ONE-DASHBOARD-KIT.md Markdown file instead.
+3. In a hurry? Say: "Skip questions and build a [SAMPLE DATA] V1 preview."
 
 WANT TO SEE WHAT THE 3 STYLES LOOK LIKE FIRST?
 Open the 03-inspiration/mockups/ folder on your computer to preview:
@@ -33,7 +42,7 @@ Open the 03-inspiration/mockups/ folder on your computer to preview:
 - style-3-luminous-ember-pro.png (Ultra-Luxe: Luminous Ember Studio)
 
 Or collect 1 to 2 screenshots of any dashboard design you love online and
-drop them in during Question 6 so your AI matches that look (in 3 colours
+drop them in during Step 3 so your AI matches that look (in 3 colours
 and 1 font max).
 
 WANT TO TEST RISK-FREE IN 2 MINUTES FIRST?

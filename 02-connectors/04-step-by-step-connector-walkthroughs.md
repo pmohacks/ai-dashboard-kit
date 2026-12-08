@@ -1,6 +1,6 @@
 # Step-by-Step Data Input & Connector Coach
 
-Once Q4 locks the user's apps and AI plan, **never leave them guessing how to get their real data in**. Pick the matching walkthrough below and guide them strictly **one short action at a time**.
+Once Step 2 locks the user's apps and AI plan, **never leave them guessing how to get their real data in**. Pick the matching walkthrough below and guide them strictly **one short action at a time**. If the user pasted work data early in Turn 1, complete the employer-approval and PII-masking compliance check (`02-connectors/02-locked-down-work-laptops.md`) before proceeding.
 
 ---
 
@@ -57,18 +57,18 @@ Tell the user:
 Tell the user:
 
 > **Not ready to connect or paste real info yet? Totally fine.**
-> Reply **`sample`** and I will load the built-in fictional dataset (`sample-morning-brief.md` for Personal/Study/Career dashboards, or `sample-project-raid.csv` for PM/Executive dashboards, both bundled inside `05-sample-inputs/` and `ALL-IN-ONE-DASHBOARD-KIT.md`), clearly badged `[SAMPLE DATA]`, so you can test V1 safely first.
+> Reply **`sample`** and I will load the built-in fictional dataset (`sample-morning-brief.md` for Personal, Fitness/Gym, Study/Exam, or Career dashboards, or `sample-project-raid.csv` for PM/Executive dashboards, both bundled inside `05-sample-inputs/` and `ALL-IN-ONE-DASHBOARD-KIT.md`), clearly badged `[SAMPLE DATA]`, so you can test V1 safely first.
 
 ---
 
-## Mandatory 3-Line Data Verification Gate (Run Before Question 6)
+## Mandatory 3-Line Data Verification Gate (Run Before Step 3)
 
-Right after the user connects an account, uploads a CSV, pastes lines, or replies `sample`, **echo back exact item counts and proceed straight into Question 6** (so there is zero extra friction or numbering collision):
+Right after the user connects an account, uploads a CSV, pastes lines, or replies `sample` (and passes any needed work-device compliance check), **echo back exact item counts and proceed cleanly into Step 3** (so there is zero extra friction or numbering collision):
 
 ```text
 Data Verified ([YOUR DATA] or [SAMPLE DATA]):
-- Loaded: [X] calendar blocks, [Y] action emails/rows, [Z] priorities/waiting-on items.
+- Loaded: [X] calendar blocks, [Y] action emails/rows, [Z] priorities/habits/waiting-on items.
 - Zero invented KPIs: nothing outside these counts will be displayed as real.
 
-Question 6 of 6: Pick your starting visual style (1. Dreamy Pastel Cozy OS, 2. Obsidian Cyber HUD, 3. Luminous Ember Studio, or 4. Upload 1-2 inspo screenshots).
+Step 3 of 3: Pick your starting visual style (1. Dreamy Pastel Cozy OS, 2. Obsidian Cyber HUD, 3. Luminous Ember Studio, or 4. Upload 1-2 inspo screenshots).
 ```

@@ -9,7 +9,7 @@ Great dashboards feel calm, intentional, and unmistakably crafted. Avoid generic
 1. **Editorial Serif + Micro-Sans Pairing (Or Crisp Monospace Telemetry):** In cozy/editorial styles, pair an italic-accent serif greeting (`Georgia` / `New York` serif *"Good morning, Maya."*) with tracked-out uppercase sans micro-labels (`11px`, `letter-spacing: 0.12em`). In futuristic/executive dark modes, pair `tabular-nums` sans KPIs with crisp monospace status chips.
 2. **The 3-Colour + 1-Font Restraint:** Use at most **3 core UI colours** (card surface, primary ink, and 1 focal accent, keeping subtle ambient background glows soft so cards remain calm) and **1 clean font pairing**.
 3. **Ambient Depth Over Flat Boxes:** Use either a soft radial pastel aura over cream graph paper (Cute Cozy), frosted dark glass over blurred violet/cyan nebula glow (Cyber HUD), or matte obsidian with one luminous gradient focal card (Luminous Ember).
-4. **Contrast, Mobile & Home Screen Friendly:** Maintain `4.5:1` text contrast and collapse cleanly down to `360px` width so users can bookmark it to an iPhone or Android Home Screen. Always include `min-width: 0` on CSS grid children, `flex-wrap: wrap` on button/pill rows, and `overflow-x: hidden` on `body` so narrow phones never clip horizontally.
+4. **Contrast, Mobile & Safe Rendering (`textContent` Only):** Maintain `4.5:1` text contrast and collapse cleanly down to `360px` width so users can open `dashboard.html` in any phone browser or pin a hosted/Artifact link to their Home Screen. Always include `min-width: 0` on CSS grid children, `flex-wrap: wrap` on button/pill rows, and `overflow-x: hidden` on `body`. On column-stacked mobile headers (`@media (max-width: 760px)`), reset header containers to `flex: none; flex-basis: auto;` so desktop `flex: 1 1 260px` rules do not create empty vertical gaps on phones, avoid `position: fixed` docks that overlap cards or clip buttons at `360px` to `390px`, and ALWAYS render user text via `textContent` (never raw `innerHTML`).
 5. **Zero Fake KPI Badges:** Always show `[SAMPLE DATA]` or `[YOUR DATA]` visibly in the header.
 6. **Single-File Delivery + Built-In Look Switcher:** Deliver V1 cleanly as an Artifact/Canvas or standalone `dashboard.html` with zero external CDN dependencies, an instant filter bar, and an optional top-right style switcher (`prefers-reduced-motion` friendly).
 
@@ -43,7 +43,7 @@ Great dashboards feel calm, intentional, and unmistakably crafted. Avoid generic
 ## Option 4: Upload Your Own Inspiration Screenshots
 
 Want a custom aesthetic you saved on Threads, Pinterest, or Dribbble?
-1. Upload **1 to 2 screenshots** during Question 6.
+1. Upload **1 to 2 screenshots** during Step 3.
 2. Tell your AI: *"Match the layout rhythm, background mood, and colour palette of these screenshots using max 3 colours and 1 font pairing. Never copy fake numbers from the screenshot; wire strictly my real inputs from Phase 2 and tweak spacing, colours, and labels one step at a time."*
 
 ---

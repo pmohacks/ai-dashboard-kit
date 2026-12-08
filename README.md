@@ -21,11 +21,12 @@ A dashboard only saves you time when it builds in the right order:
 
 ## Preview the 3 Built-In Dashboard Styles
 
-Every style works on `$0` free AI tiers inside interactive Artifacts/Canvas or as a single standalone `dashboard.html` file you can save to your iPhone or Android Home Screen:
+Every style works on `$0` free AI tiers inside interactive Artifacts/Canvas or as a single standalone `dashboard.html` file you can open in any desktop or phone browser (bookmark an Artifact/Canvas share link or hosted URL like GitHub Pages to add it to an iPhone or Android Home Screen):
 
 | Style 1 (Super Cute): Dreamy Pastel Cozy OS | Style 2 (Super Futuristic): Obsidian Cyber HUD | Style 3 (Ultra-Luxe): Luminous Ember Studio |
 |---|---|---|
 | ![Style 1 Dreamy Pastel Cozy OS](03-inspiration/mockups/style-1-dreamy-pastel-cozy.png) | ![Style 2 Obsidian Cyber HUD](03-inspiration/mockups/style-2-futuristic-cyber-hud.png) | ![Style 3 Luminous Ember Studio](03-inspiration/mockups/style-3-luminous-ember-pro.png) |
+| Cream graph paper `#FFF8F3`, blush/lavender glow, `#3D242C` ink, berry `#9D174D`, italic serif header, ring + 7-day strip | Pitch obsidian `#040712` dot grid, blurred violet/cyan nebula glass, `#F8FAFC` ink, cyan `#22D3EE`, circular HUD core | Matte obsidian `#08090D`, graphite bento `#13151C`, peach-amber hero gradient `#FCEADB`->`#DE7E4B`, semi-gauge + RAID feed |
 
 **Or Option 4: Bring Your Own Inspo.** Upload 1 to 2 screenshots of any dashboard aesthetic you love online and the kit extracts its layout rhythm and colour mood in **max 3 colours + 1 font** while keeping `[YOUR DATA]` separated cleanly from `[SAMPLE DATA]`.
 
@@ -33,8 +34,19 @@ Every style works on `$0` free AI tiers inside interactive Artifacts/Canvas or a
 
 ## How to Use This Kit (Choose Your Path)
 
-### Step 0: Audit This Repo for Safety First (Before Downloading)
-Paste this prompt into **Claude, ChatGPT, or Gemini** so your AI inspects every file before you download or upload anything:
+### Quick Start: 1 Copy-Paste Launch Prompt (Audits First, Builds in 3 Simple Steps)
+Paste this single prompt into **Claude, ChatGPT, or Gemini** (it inspects all 30 files for safety first, then starts **Step 1 of 3** immediately):
+
+```text
+Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first and give me a 2-line safety verdict (confirm zero scripts, zero binaries, zero backdoors).
+
+Once confirmed safe, fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/ALL-IN-ONE-DASHBOARD-KIT.md and start Step 1 of 3 (one short step at a time).
+```
+
+> **Important upload tips:** If your web AI blocks live GitHub fetches, download **only** `ALL-IN-ONE-DASHBOARD-KIT.md` (raw `.md`) and upload it into chat. **Never press `Cmd+P` / Save-as-PDF** on this GitHub page (a printed PDF drops the interview protocol, style CSS recipes, and sample inputs). If you just want to run a dedicated safety inspection before launching, use the standalone prompt below.
+
+### Step 0: Standalone Safety Audit Prompt (Optional)
+Paste this prompt into **Claude, ChatGPT, or Gemini** if you want an audit-only check before downloading or using the kit:
 
 ```text
 Inspect https://github.com/pmohacks/ai-dashboard-kit before I download or use it.
@@ -48,15 +60,14 @@ Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-
 
 *(Security reviewers and IT teams can inspect the full 30-file 1:1 manifest in [`SECURITY-AND-TRUST.md`](SECURITY-AND-TRUST.md).)*
 
-### Step 1: Launch in 1 Step (Pick What Fits Your AI App)
+### Alternative Upload Paths (Single File or Local Folder)
 
-1. **Zero-Download URL Mode (2 Direct Fetches, Fastest):**
-   Paste into any web AI that can fetch URLs:
-   `Audit https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-AND-TRUST.md first. Once confirmed safe, fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/ALL-IN-ONE-DASHBOARD-KIT.md and ask me Question 1 of 6 (one question at a time).`
-2. **Web AI Chats With Single-File Upload (`ChatGPT Free/Plus`, `Claude Web`):**
-   Download ZIP -> upload ONLY **`ALL-IN-ONE-DASHBOARD-KIT.md`** -> say: *"Read `ALL-IN-ONE-DASHBOARD-KIT.md` and ask Question 1 of 6."*
-3. **Desktop Folders & Projects (`Claude Cowork`, `Claude Desktop`, `Claude Code`, `Cursor`, `Antigravity`):**
-   Unzip or clone this folder cleanly -> point your AI strictly at `ai-dashboard-kit/` (`CLAUDE.md` and `AGENTS.md` auto-load) -> say: *"Read `START-HERE.md` and ask Question 1 of 6."*
+1. **Web AI Chats With Single-File Upload (`ChatGPT Free/Plus`, `Claude Web`):**
+   Download ZIP -> upload ONLY **`ALL-IN-ONE-DASHBOARD-KIT.md`** (raw `.md`, not PDF, and never upload both this file and all 29 individual files together) -> say: *"Read `ALL-IN-ONE-DASHBOARD-KIT.md` and start Step 1 of 3."*
+2. **Desktop Folders & Projects (`Claude Cowork`, `Claude Desktop`, `Claude Code`, `Cursor`, `Antigravity`):**
+   Unzip or clone cleanly into its own isolated `ai-dashboard-kit/` subfolder (do not overwrite an existing project's root `CLAUDE.md` or `AGENTS.md`) -> point your AI strictly at `ai-dashboard-kit/` -> say: *"Read `START-HERE.md` and start Step 1 of 3."*
+3. **In a Hurry (1-Turn Instant Preview):**
+   Tell your AI: *"Skip questions and give me a `[SAMPLE DATA]` preview for work and gym using Cyber HUD right now."*
 
 ---
 
@@ -78,14 +89,14 @@ ai-dashboard-kit/
 |-- 00-OPEN-ME-FIRST.txt                     <-- Post-download quick start (1-file vs folder)
 |-- ALL-IN-ONE-DASHBOARD-KIT.md              <-- Single-file compiled kit for ChatGPT/web uploads
 |-- README.md                                <-- Safety prompt, visual gallery & overview
-|-- START-HERE.md                            <-- Master 5-phase AI interview & build protocol
+|-- START-HERE.md                            <-- Master 3-step AI interview & build protocol
 |-- SECURITY-AND-TRUST.md                    <-- Explicit 1:1 30-file audit manifest & guarantees
 |-- CLAUDE.md                                <-- Auto-loaded standing rules for Claude tools
 |-- AGENTS.md                                <-- Auto-loaded rules for Gemini/Codex/Cursor
 |-- LICENSE                                  <-- Open MIT Licence ($0)
 |
 |-- 01-interview/
-|   |-- 01-discovery-interview.md            <-- 6 adaptive one-question-at-a-time prompts
+|   |-- 01-discovery-interview.md            <-- 3 adaptive one-step-at-a-time guided prompts
 |   |-- 02-inputs-and-decision-metrics.md    <-- Vanity metric vs real decision metric filter
 |   `-- 03-daily-update-cadence.md           <-- Live sync, folder-drop & 2-min paste rituals
 |

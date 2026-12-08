@@ -22,12 +22,12 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 1 | `00-OPEN-ME-FIRST.txt` | Text | Post-download 60-second orientation (1-file upload vs full folder) |
 | 2 | `ALL-IN-ONE-DASHBOARD-KIT.md` | Markdown | Single compiled file bundling the full kit for web AI chat uploads |
 | 3 | `README.md` | Markdown | Public overview, safety prompt, 3 mockup previews & folder map |
-| 4 | `START-HERE.md` | Markdown | Master 5-phase one-question-at-a-time AI interview protocol |
+| 4 | `START-HERE.md` | Markdown | Master 3-step guided AI interview & build protocol (with Fast-Track Override) |
 | 5 | `SECURITY-AND-TRUST.md` | Markdown | This explicit audit guarantee and 30-file manifest |
 | 6 | `CLAUDE.md` | Markdown | Standing rules for Claude Projects, Cowork, and Claude Code |
 | 7 | `AGENTS.md` | Markdown | Standing rules for Gemini, Antigravity, ChatGPT, and Cursor |
 | 8 | `LICENSE` | Text | Standard MIT Licence (Copyright 2026 PMO Hacks) |
-| 9 | `01-interview/01-discovery-interview.md` | Markdown | 6 adaptive one-at-a-time discovery questions |
+| 9 | `01-interview/01-discovery-interview.md` | Markdown | 3 adaptive one-step-at-a-time discovery prompts |
 | 10 | `01-interview/02-inputs-and-decision-metrics.md` | Markdown | Vanity metric vs actionable decision metric reference |
 | 11 | `01-interview/03-daily-update-cadence.md` | Markdown | Live sync, folder-drop, and 2-minute paste refresh routines |
 | 12 | `02-connectors/01-connector-matrix.md` | Markdown | Setup guide across Gmail, Yahoo, Outlook, Notion, Sheets, Jira |
