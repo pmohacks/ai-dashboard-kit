@@ -1,6 +1,6 @@
 # ALL-IN-ONE AI Dashboard Starter Kit (Single-File Web Upload Edition)
 
-Upload ONLY this single file into any web AI chat (Claude Free/Pro, ChatGPT Free/Plus, Gemini) when folder uploads are unavailable. Follow START-HERE.md below strictly: ask ONE question at a time (Question 1 of 6 first), never invent fake numbers without `[SAMPLE DATA]`, stay read-only first, and let the user pick one of the 3 built-in visual styles or upload 1 to 2 inspiration screenshots.
+Upload ONLY this single file into any web AI chat (Claude Free/Pro, ChatGPT Free/Plus, Gemini) when folder uploads are unavailable. Follow START-HERE.md below strictly: ask ONE question at a time (Question 1 of 6 first), use 02-connectors/04-step-by-step-connector-walkthroughs.md to walk the user step-by-step through entering or connecting real inputs, run the 3-Line Data Verification Gate, never invent fake numbers without `[SAMPLE DATA]`, stay read-only first, and let the user pick one of the 3 built-in visual styles or upload 1 to 2 inspiration screenshots.
 
 **Note on Visual Mockups:** When loaded as a single file, the 3 preview PNGs live online at `https://pmohacks.com/ai-dashboard-kit/` (and in `03-inspiration/mockups/` in the full folder); their CSS recipes, colour palettes, card structures, and SVG patterns are included verbatim below.
 
@@ -44,12 +44,12 @@ Walk through `01-interview/01-discovery-interview.md` strictly **one question pe
 
 ## Phase 3: Connector & Refresh Blueprint
 
-Before building any UI, present a crisp **3-line Data & Connector Blueprint** matching their answers against `02-connectors/01-connector-matrix.md` and `01-interview/03-daily-update-cadence.md`:
-- **Tier 1 (Live Built-in Connectors / MCPs):** Native read-only integrations available inside their AI tool (for example Gmail, Google Calendar, Notion, Jira, Google Drive, or local folders in Cowork/Desktop/Code).
-- **Tier 2 (Zero-IT-Ticket File Drops):** Morning or Monday CSV/TSV exports, `.ics` calendar exports, or Markdown notes placed into one clean input folder (`02-connectors/02-locked-down-work-laptops.md`).
-- **Tier 3 (2-Minute Morning Paste Ritual):** Works anywhere, including `$0` free plans and strict corporate environments, turning a voice transcript or pasted task list into a freshly updated dashboard in 90 seconds.
+Before building any UI, guide the user cleanly through `02-connectors/04-step-by-step-connector-walkthroughs.md` matching their answers against `02-connectors/01-connector-matrix.md` and `01-interview/03-daily-update-cadence.md`:
+- **Tier 1 (Walkthrough A: Paid Native Connectors):** Exact click steps (`Settings -> Connectors -> Read-only ON`), keeping Send/Delete OFF.
+- **Tier 2 (Walkthroughs C & D: Zero-IT File Drops):** Exact `.csv` / `.ics` export clicks + quick PII scrub.
+- **Tier 3 (Walkthrough B: Free `$0` 45-Second Paste, or Walkthrough E `[SAMPLE DATA]` Dry Run):** Works on every free plan with zero integrations.
 
-Ask Q5 to lock their easiest refresh habit, then move directly to Q6.
+Ask Q5 to lock their easiest refresh habit, give them the exact matching walkthrough (A, B, C, D, or E) so they load or paste their real data right now, and **ALWAYS run the 3-Line Data Verification Gate** (echoing exact item counts loaded and confirming zero invented numbers) before moving to Q6.
 
 ---
 
@@ -137,7 +137,7 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 
 ---
 
-## Complete 1:1 File Inventory (All 29 Files in Repository)
+## Complete 1:1 File Inventory (All 30 Files in Repository)
 
 | # | Path | Format | Plain-English Purpose |
 |---|---|---|---|
@@ -145,7 +145,7 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 2 | `ALL-IN-ONE-DASHBOARD-KIT.md` | Markdown | Single compiled file bundling the full kit for web AI chat uploads |
 | 3 | `README.md` | Markdown | Public overview, safety prompt, 3 mockup previews & folder map |
 | 4 | `START-HERE.md` | Markdown | Master 5-phase one-question-at-a-time AI interview protocol |
-| 5 | `SECURITY-AND-TRUST.md` | Markdown | This explicit audit guarantee and 29-file manifest |
+| 5 | `SECURITY-AND-TRUST.md` | Markdown | This explicit audit guarantee and 30-file manifest |
 | 6 | `CLAUDE.md` | Markdown | Standing rules for Claude Projects, Cowork, and Claude Code |
 | 7 | `AGENTS.md` | Markdown | Standing rules for Gemini, Antigravity, ChatGPT, and Cursor |
 | 8 | `LICENSE` | Text | Standard MIT Licence (Copyright 2026 PMO Hacks) |
@@ -155,21 +155,22 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 12 | `02-connectors/01-connector-matrix.md` | Markdown | Setup guide across Gmail, Yahoo, Outlook, Notion, Sheets, Jira |
 | 13 | `02-connectors/02-locked-down-work-laptops.md` | Markdown | IT-safe zero-OAuth workflows and NDA/PII compliance screening |
 | 14 | `02-connectors/03-read-only-safety-rules.md` | Markdown | Least-privilege and indirect prompt-injection safety rules |
-| 15 | `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png` | PNG Image | Static visual mockup: Super Cute Dreamy Pastel Cozy OS (`1440x900`) |
-| 16 | `03-inspiration/mockups/style-2-futuristic-cyber-hud.png` | PNG Image | Static visual mockup: Super Futuristic Obsidian Cyber HUD (`1440x900`) |
-| 17 | `03-inspiration/mockups/style-3-luminous-ember-pro.png` | PNG Image | Static visual mockup: Ultra-Luxe Luminous Ember Studio (`1440x900`) |
-| 18 | `03-inspiration/01-personal-morning-command-centre.md` | Markdown | Personal daily priorities, calendar, and inbox triage blueprint |
-| 19 | `03-inspiration/02-project-manager-delivery-hq.md` | Markdown | PM delivery RAG status, sponsor decisions, and RAID blueprint |
-| 20 | `03-inspiration/03-executive-portfolio-pulse.md` | Markdown | Multi-project portfolio health and bottleneck blueprint |
-| 21 | `03-inspiration/04-career-and-job-search-hub.md` | Markdown | Job pipeline, follow-up timers, and interview prep blueprint |
-| 22 | `03-inspiration/05-solo-business-and-freelance-os.md` | Markdown | Client deliverables, overdue invoices, and pipeline blueprint |
-| 23 | `03-inspiration/06-study-and-exam-prep-hq.md` | Markdown | Exam countdown, weak-domain radar, and study streak blueprint |
-| 24 | `03-inspiration/07-design-systems-and-layouts.md` | Markdown | Built-in mockup guide, 3-colour/1-font inspo rule & responsive rules |
-| 25 | `04-prompts/01-safety-audit-prompt.md` | Markdown | Long and short copy-paste safety inspection prompts |
-| 26 | `04-prompts/02-build-my-dashboard-prompt.md` | Markdown | Kickoff prompts for 1-file, folder, URL, or sample dry runs |
-| 27 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 11 follow-up prompts to simplify, re-theme, or expand V1 |
-| 28 | `05-sample-inputs/sample-morning-brief.md` | Markdown | 100% fictional morning agenda, inbox, and priority notes |
-| 29 | `05-sample-inputs/sample-project-raid.csv` | CSV | 100% fictional 8-row project RAID dataset for dry runs |
+| 15 | `02-connectors/04-step-by-step-connector-walkthroughs.md` | Markdown | Click-by-click Data & Connector Coach + Data Verification Gate |
+| 16 | `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png` | PNG Image | Static visual mockup: Super Cute Dreamy Pastel Cozy OS (`1440x900`) |
+| 17 | `03-inspiration/mockups/style-2-futuristic-cyber-hud.png` | PNG Image | Static visual mockup: Super Futuristic Obsidian Cyber HUD (`1440x900`) |
+| 18 | `03-inspiration/mockups/style-3-luminous-ember-pro.png` | PNG Image | Static visual mockup: Ultra-Luxe Luminous Ember Studio (`1440x900`) |
+| 19 | `03-inspiration/01-personal-morning-command-centre.md` | Markdown | Personal daily priorities, calendar, and inbox triage blueprint |
+| 20 | `03-inspiration/02-project-manager-delivery-hq.md` | Markdown | PM delivery RAG status, sponsor decisions, and RAID blueprint |
+| 21 | `03-inspiration/03-executive-portfolio-pulse.md` | Markdown | Multi-project portfolio health and bottleneck blueprint |
+| 22 | `03-inspiration/04-career-and-job-search-hub.md` | Markdown | Job pipeline, follow-up timers, and interview prep blueprint |
+| 23 | `03-inspiration/05-solo-business-and-freelance-os.md` | Markdown | Client deliverables, overdue invoices, and pipeline blueprint |
+| 24 | `03-inspiration/06-study-and-exam-prep-hq.md` | Markdown | Exam countdown, weak-domain radar, and study streak blueprint |
+| 25 | `03-inspiration/07-design-systems-and-layouts.md` | Markdown | Built-in mockup guide, 3-colour/1-font inspo rule & responsive rules |
+| 26 | `04-prompts/01-safety-audit-prompt.md` | Markdown | Long and short copy-paste safety inspection prompts |
+| 27 | `04-prompts/02-build-my-dashboard-prompt.md` | Markdown | Kickoff prompts for 1-file, folder, URL, or sample dry runs |
+| 28 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 11 follow-up prompts to simplify, re-theme, or expand V1 |
+| 29 | `05-sample-inputs/sample-morning-brief.md` | Markdown | 100% fictional morning agenda, inbox, and priority notes |
+| 30 | `05-sample-inputs/sample-project-raid.csv` | CSV | 100% fictional 8-row project RAID dataset for dry runs |
 
 ---
 
@@ -501,6 +502,84 @@ Connecting an AI assistant to real emails, calendars, and task trackers introduc
 ## 5. Inspect Before Running Anything New
 - This repository contains **zero executable code** (only plain-text `.md`, `.txt`, and `.csv`).
 - If you later ask an AI to write a Python or Node sync script for local automation, inspect every line first, verify outbound network hosts, and confirm no local secrets are read or uploaded.
+
+---
+
+
+<!-- BEGIN FILE: 02-connectors/04-step-by-step-connector-walkthroughs.md -->
+## Reference File: `02-connectors/04-step-by-step-connector-walkthroughs.md`
+
+# Step-by-Step Data Input & Connector Coach
+
+Once Q4 locks the user's apps and AI plan, **never leave them guessing how to get their real data in**. Pick the matching walkthrough below and guide them strictly **one short action at a time**.
+
+---
+
+## Walkthrough A: Paid AI Plan With Native Connectors (Gmail, Google Calendar, Drive, Notion, Slack)
+
+Tell the user:
+
+> **Let's connect your accounts read-only (takes 30 seconds, zero coding):**
+> 1. Click your **Profile / Settings** icon inside your AI app and open **Connectors / Integrations**.
+> 2. Switch ON **Gmail (Read-only)**, **Google Calendar (Read-only)**, or **Notion (Read-only)**.
+> 3. Leave **Send Email**, **Delete**, and **Edit Events** turned **OFF**.
+> 4. Reply **`done`** here and I will verify what I can read before drawing your dashboard.
+
+---
+
+## Walkthrough B: Free `$0` AI Plan With Gmail, Google Calendar & Apple Notes (45-Second Paste)
+
+Tell the user:
+
+> **Zero paid subscription needed. Grab today's real inputs in 45 seconds:**
+> 1. **Google Calendar:** Open Calendar, switch top-right view from Week to **Schedule**, press `Cmd+A` (or `Ctrl+A`) -> Copy, and paste those lines here.
+> 2. **Gmail:** Type `is:unread is:important` in the Gmail search bar and copy just the top 3 to 5 sender + subject lines needing action.
+> 3. **Apple Notes / Brain Dump:** Copy your top 3 tasks (or type 3 quick lines like `Wait: Alex - Cutover reply`).
+> Paste all of that right here in one reply (you can scrub any private names first).
+
+---
+
+## Walkthrough C: Yahoo Mail, iCloud Mail & Apple Calendar
+
+Tell the user:
+
+> **Never share your Yahoo or iCloud password anywhere. Use this 60-second safe grab:**
+> 1. **Yahoo / iCloud Mail:** Click **Starred** or **Flagged** for today, skim the top 3 to 5 threads requiring a human reply, and dictate or type 1 short sentence per message (for example *"Vendor X delayed delivery to Thursday"*).
+> 2. **Apple Calendar:** Either read out today's meeting times OR in macOS Calendar click **File -> Export -> Export... (`.ics`)** and drop that single `.ics` file into this chat/folder.
+
+---
+
+## Walkthrough D: Excel, Google Sheets, Power BI, Jira, Asana & Notion Exports
+
+Tell the user:
+
+> **No API or IT ticket required. Drop 1 clean spreadsheet export:**
+> 1. In **Google Sheets / Excel:** Click **File -> Download -> Comma Separated Values (`.csv`)**.
+> 2. In **Jira / Asana / ClickUp / Monday / Power BI:** Click **Export -> CSV (Current fields)** keeping only `Key, Summary, Owner, Status, Due Date`.
+> 3. In **Notion:** Open your database menu (`...`) -> **Export -> Markdown & CSV**.
+> 4. Quick safety scrub: delete any column holding passwords, salaries, or private client details, then drag that single `.csv` file into this chat (or drop it into your input folder).
+
+---
+
+## Walkthrough E: Nervous First-Timer Dry Run (`[SAMPLE DATA]`)
+
+Tell the user:
+
+> **Not ready to connect or paste real info yet? Totally fine.**
+> Reply **`sample`** and I will load the clean fictional files inside `05-sample-inputs/` (`sample-morning-brief.md` or `sample-project-raid.csv`) first, clearly tagged `[SAMPLE DATA]`, so you can click around V1 safely before adding any real line of your own.
+
+---
+
+## Mandatory 3-Line Data Verification Gate (Run Before Drawing V1)
+
+Right after the user connects an account, uploads a CSV, pastes lines, or replies `sample`, **echo back the exact counts you received before rendering any dashboard**:
+
+```text
+Data Verified ([YOUR DATA] or [SAMPLE DATA]):
+- Loaded: [X] calendar blocks, [Y] action emails/rows, [Z] priorities/waiting-on items.
+- Zero invented KPIs: nothing outside these counts will be displayed as real.
+Ready for Question 6 (pick your visual style)? Reply 1 or pick Style 1, 2, 3, or upload screenshots.
+```
 
 ---
 

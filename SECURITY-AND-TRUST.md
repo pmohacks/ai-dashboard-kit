@@ -15,7 +15,7 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 
 ---
 
-## Complete 1:1 File Inventory (All 29 Files in Repository)
+## Complete 1:1 File Inventory (All 30 Files in Repository)
 
 | # | Path | Format | Plain-English Purpose |
 |---|---|---|---|
@@ -23,7 +23,7 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 2 | `ALL-IN-ONE-DASHBOARD-KIT.md` | Markdown | Single compiled file bundling the full kit for web AI chat uploads |
 | 3 | `README.md` | Markdown | Public overview, safety prompt, 3 mockup previews & folder map |
 | 4 | `START-HERE.md` | Markdown | Master 5-phase one-question-at-a-time AI interview protocol |
-| 5 | `SECURITY-AND-TRUST.md` | Markdown | This explicit audit guarantee and 29-file manifest |
+| 5 | `SECURITY-AND-TRUST.md` | Markdown | This explicit audit guarantee and 30-file manifest |
 | 6 | `CLAUDE.md` | Markdown | Standing rules for Claude Projects, Cowork, and Claude Code |
 | 7 | `AGENTS.md` | Markdown | Standing rules for Gemini, Antigravity, ChatGPT, and Cursor |
 | 8 | `LICENSE` | Text | Standard MIT Licence (Copyright 2026 PMO Hacks) |
@@ -33,18 +33,19 @@ This file exists so **any user, AI safety reviewer, or IT security lead** can au
 | 12 | `02-connectors/01-connector-matrix.md` | Markdown | Setup guide across Gmail, Yahoo, Outlook, Notion, Sheets, Jira |
 | 13 | `02-connectors/02-locked-down-work-laptops.md` | Markdown | IT-safe zero-OAuth workflows and NDA/PII compliance screening |
 | 14 | `02-connectors/03-read-only-safety-rules.md` | Markdown | Least-privilege and indirect prompt-injection safety rules |
-| 15 | `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png` | PNG Image | Static visual mockup: Super Cute Dreamy Pastel Cozy OS (`1440x900`) |
-| 16 | `03-inspiration/mockups/style-2-futuristic-cyber-hud.png` | PNG Image | Static visual mockup: Super Futuristic Obsidian Cyber HUD (`1440x900`) |
-| 17 | `03-inspiration/mockups/style-3-luminous-ember-pro.png` | PNG Image | Static visual mockup: Ultra-Luxe Luminous Ember Studio (`1440x900`) |
-| 18 | `03-inspiration/01-personal-morning-command-centre.md` | Markdown | Personal daily priorities, calendar, and inbox triage blueprint |
-| 19 | `03-inspiration/02-project-manager-delivery-hq.md` | Markdown | PM delivery RAG status, sponsor decisions, and RAID blueprint |
-| 20 | `03-inspiration/03-executive-portfolio-pulse.md` | Markdown | Multi-project portfolio health and bottleneck blueprint |
-| 21 | `03-inspiration/04-career-and-job-search-hub.md` | Markdown | Job pipeline, follow-up timers, and interview prep blueprint |
-| 22 | `03-inspiration/05-solo-business-and-freelance-os.md` | Markdown | Client deliverables, overdue invoices, and pipeline blueprint |
-| 23 | `03-inspiration/06-study-and-exam-prep-hq.md` | Markdown | Exam countdown, weak-domain radar, and study streak blueprint |
-| 24 | `03-inspiration/07-design-systems-and-layouts.md` | Markdown | Built-in mockup guide, 3-colour/1-font inspo rule & responsive rules |
-| 25 | `04-prompts/01-safety-audit-prompt.md` | Markdown | Long and short copy-paste safety inspection prompts |
-| 26 | `04-prompts/02-build-my-dashboard-prompt.md` | Markdown | Kickoff prompts for 1-file, folder, URL, or sample dry runs |
-| 27 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 11 follow-up prompts to simplify, re-theme, or expand V1 |
-| 28 | `05-sample-inputs/sample-morning-brief.md` | Markdown | 100% fictional morning agenda, inbox, and priority notes |
-| 29 | `05-sample-inputs/sample-project-raid.csv` | CSV | 100% fictional 8-row project RAID dataset for dry runs |
+| 15 | `02-connectors/04-step-by-step-connector-walkthroughs.md` | Markdown | Click-by-click Data & Connector Coach + Data Verification Gate |
+| 16 | `03-inspiration/mockups/style-1-dreamy-pastel-cozy.png` | PNG Image | Static visual mockup: Super Cute Dreamy Pastel Cozy OS (`1440x900`) |
+| 17 | `03-inspiration/mockups/style-2-futuristic-cyber-hud.png` | PNG Image | Static visual mockup: Super Futuristic Obsidian Cyber HUD (`1440x900`) |
+| 18 | `03-inspiration/mockups/style-3-luminous-ember-pro.png` | PNG Image | Static visual mockup: Ultra-Luxe Luminous Ember Studio (`1440x900`) |
+| 19 | `03-inspiration/01-personal-morning-command-centre.md` | Markdown | Personal daily priorities, calendar, and inbox triage blueprint |
+| 20 | `03-inspiration/02-project-manager-delivery-hq.md` | Markdown | PM delivery RAG status, sponsor decisions, and RAID blueprint |
+| 21 | `03-inspiration/03-executive-portfolio-pulse.md` | Markdown | Multi-project portfolio health and bottleneck blueprint |
+| 22 | `03-inspiration/04-career-and-job-search-hub.md` | Markdown | Job pipeline, follow-up timers, and interview prep blueprint |
+| 23 | `03-inspiration/05-solo-business-and-freelance-os.md` | Markdown | Client deliverables, overdue invoices, and pipeline blueprint |
+| 24 | `03-inspiration/06-study-and-exam-prep-hq.md` | Markdown | Exam countdown, weak-domain radar, and study streak blueprint |
+| 25 | `03-inspiration/07-design-systems-and-layouts.md` | Markdown | Built-in mockup guide, 3-colour/1-font inspo rule & responsive rules |
+| 26 | `04-prompts/01-safety-audit-prompt.md` | Markdown | Long and short copy-paste safety inspection prompts |
+| 27 | `04-prompts/02-build-my-dashboard-prompt.md` | Markdown | Kickoff prompts for 1-file, folder, URL, or sample dry runs |
+| 28 | `04-prompts/03-customize-and-iterate-prompts.md` | Markdown | 11 follow-up prompts to simplify, re-theme, or expand V1 |
+| 29 | `05-sample-inputs/sample-morning-brief.md` | Markdown | 100% fictional morning agenda, inbox, and priority notes |
+| 30 | `05-sample-inputs/sample-project-raid.csv` | CSV | 100% fictional 8-row project RAID dataset for dry runs |

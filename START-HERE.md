@@ -32,12 +32,12 @@ Walk through `01-interview/01-discovery-interview.md` strictly **one question pe
 
 ## Phase 3: Connector & Refresh Blueprint
 
-Before building any UI, present a crisp **3-line Data & Connector Blueprint** matching their answers against `02-connectors/01-connector-matrix.md` and `01-interview/03-daily-update-cadence.md`:
-- **Tier 1 (Live Built-in Connectors / MCPs):** Native read-only integrations available inside their AI tool (for example Gmail, Google Calendar, Notion, Jira, Google Drive, or local folders in Cowork/Desktop/Code).
-- **Tier 2 (Zero-IT-Ticket File Drops):** Morning or Monday CSV/TSV exports, `.ics` calendar exports, or Markdown notes placed into one clean input folder (`02-connectors/02-locked-down-work-laptops.md`).
-- **Tier 3 (2-Minute Morning Paste Ritual):** Works anywhere, including `$0` free plans and strict corporate environments, turning a voice transcript or pasted task list into a freshly updated dashboard in 90 seconds.
+Before building any UI, guide the user cleanly through `02-connectors/04-step-by-step-connector-walkthroughs.md` matching their answers against `02-connectors/01-connector-matrix.md` and `01-interview/03-daily-update-cadence.md`:
+- **Tier 1 (Walkthrough A: Paid Native Connectors):** Exact click steps (`Settings -> Connectors -> Read-only ON`), keeping Send/Delete OFF.
+- **Tier 2 (Walkthroughs C & D: Zero-IT File Drops):** Exact `.csv` / `.ics` export clicks + quick PII scrub.
+- **Tier 3 (Walkthrough B: Free `$0` 45-Second Paste, or Walkthrough E `[SAMPLE DATA]` Dry Run):** Works on every free plan with zero integrations.
 
-Ask Q5 to lock their easiest refresh habit, then move directly to Q6.
+Ask Q5 to lock their easiest refresh habit, give them the exact matching walkthrough (A, B, C, D, or E) so they load or paste their real data right now, and **ALWAYS run the 3-Line Data Verification Gate** (echoing exact item counts loaded and confirming zero invented numbers) before moving to Q6.
 
 ---
 

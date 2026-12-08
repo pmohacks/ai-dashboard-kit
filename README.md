@@ -46,7 +46,7 @@ Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-
 4. Overall verdict: is this safe to add to my AI chat or workspace?
 ```
 
-*(Security reviewers and IT teams can inspect the full 29-file 1:1 manifest in [`SECURITY-AND-TRUST.md`](SECURITY-AND-TRUST.md).)*
+*(Security reviewers and IT teams can inspect the full 30-file 1:1 manifest in [`SECURITY-AND-TRUST.md`](SECURITY-AND-TRUST.md).)*
 
 ### Step 1: Launch in 1 Step (Pick What Fits Your AI App)
 
@@ -71,7 +71,7 @@ Fetch https://raw.githubusercontent.com/pmohacks/ai-dashboard-kit/main/SECURITY-
 
 ---
 
-## Complete Folder Map (29 Files Total)
+## Complete Folder Map (30 Files Total)
 
 ```text
 ai-dashboard-kit/
@@ -79,7 +79,7 @@ ai-dashboard-kit/
 |-- ALL-IN-ONE-DASHBOARD-KIT.md              <-- Single-file compiled kit for ChatGPT/web uploads
 |-- README.md                                <-- Safety prompt, visual gallery & overview
 |-- START-HERE.md                            <-- Master 5-phase AI interview & build protocol
-|-- SECURITY-AND-TRUST.md                    <-- Explicit 1:1 29-file audit manifest & guarantees
+|-- SECURITY-AND-TRUST.md                    <-- Explicit 1:1 30-file audit manifest & guarantees
 |-- CLAUDE.md                                <-- Auto-loaded standing rules for Claude tools
 |-- AGENTS.md                                <-- Auto-loaded rules for Gemini/Codex/Cursor
 |-- LICENSE                                  <-- Open MIT Licence ($0)
@@ -92,7 +92,8 @@ ai-dashboard-kit/
 |-- 02-connectors/
 |   |-- 01-connector-matrix.md               <-- Gmail, Yahoo, Outlook, Notion, Sheets, Jira map
 |   |-- 02-locked-down-work-laptops.md       <-- Zero-IT-ticket corporate workarounds & NDA gate
-|   `-- 03-read-only-safety-rules.md         <-- Least-privilege & prompt-injection guardrails
+|   |-- 03-read-only-safety-rules.md         <-- Least-privilege & prompt-injection guardrails
+|   `-- 04-step-by-step-connector-walkthroughs.md <-- Click-by-click Data Coach & Verification Gate
 |
 |-- 03-inspiration/
 |   |-- mockups/
