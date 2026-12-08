@@ -1,0 +1,9 @@
+Key,Type,Workstream,Summary,Owner,Status,RAG,Baseline_Due,Forecast_Due,Decision_Or_Next_Action
+R-01,Risk,Auth Migration,Third-party SSO sandbox credentials delayed by vendor security team,Marcus Vance,Open,Red,2026-12-08,2026-12-14,Escalate to Vendor Account Lead today at 14:00
+D-02,Decision,Checkout V2,Sponsor sign-off required on $18K load-testing extension before freeze,Elena Rostova,Waiting,Amber,2026-12-09,2026-12-11,Present 2-option cost comparison in Thursday Steering
+I-03,Issue,Mobile App,iOS 19 push notification badge count fails intermittently on background wake,Priya Nair,In Progress,Amber,2026-12-10,2026-12-12,QA verification build scheduled Wednesday morning
+A-04,Action,Data Warehouse,Publish redacted billing table schema to analytics staging environment,Devon Brooks,On Track,Green,2026-12-11,2026-12-11,Run automated schema parity check Friday
+R-05,Risk,Support Ops,Two tier-2 support specialists on overlapping annual leave week of Dec 21,Jordan Lee,Mitigated,Green,2026-12-15,2026-12-15,Cross-trained backup contractor roster approved
+D-06,Decision,Reporting,Choose Phase 2 client portal launch window: Dec 18 vs Jan 6 post-freeze,Sponsor Team,Waiting,Red,2026-12-07,2026-12-10,Need firm go/no-go email today to protect QA team schedule
+A-07,Action,Security,Complete read-only role permission audit across staging accounts,Marcus Vance,On Track,Green,2026-12-12,2026-12-12,Attach signed checklist to release folder
+A-08,Action,Training,Record 8-minute walkthrough video for regional branch managers,Priya Nair,Waiting,Amber,2026-12-14,2026-12-16,Script approved; waiting on final staging UI screenshot

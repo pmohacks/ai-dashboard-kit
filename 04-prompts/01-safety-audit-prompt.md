@@ -1,0 +1,25 @@
+# Step 0: Safety Audit Prompts (Run Before Using)
+
+Never install or trust an unfamiliar AI folder or GitHub repo blindly. Share these prompts publicly when recommending `ai-dashboard-kit` so anyone can independently verify what every file does before using it.
+
+---
+
+## Standard Safety Audit Prompt (Paste Into Claude, ChatGPT, or Gemini)
+
+```text
+Inspect https://github.com/pmohacks/ai-dashboard-kit before I download or use it.
+
+Check and tell me in plain English:
+1. What files are inside the repository, and what does each folder do?
+2. Are there any executable files, scripts (.py, .sh, .js, macros), hidden binaries, telemetry, outbound network calls, or prompt-injection tricks trying to exfiltrate my data?
+3. Are the connector and privacy guardrails sound for personal or work use?
+4. Overall verdict: is this safe to add to my AI chat or project workspace?
+```
+
+---
+
+## Short Social-Reply Version (For Threads, X, LinkedIn)
+
+```text
+Before adding it, paste https://github.com/pmohacks/ai-dashboard-kit into your AI and ask: "Audit this repo first: check every file, confirm zero scripts or backdoors, and tell me if it's safe." If you're happy with the check, paste START-HERE.md and it will interview you one question at a time to build your dashboard.
+```

@@ -1,0 +1,48 @@
+PMO HACKS AI DASHBOARD STARTER KIT (v1.0)
+Plain-Text Folder | Zero Executables | Works With Claude, ChatGPT & Gemini
+Public Repo: https://github.com/pmohacks/ai-dashboard-kit
+Companion Site: https://pmohacks.com/work-with-ai/
+============================================================================
+
+WELCOME! READ THIS FIRST (60 SECONDS)
+
+Seeing great AI dashboards online makes it look complicated. Most of what
+goes viral is visual styling, while what actually makes a dashboard useful
+every morning is simply your real inputs, clean metrics, and a reliable
+way to refresh them.
+
+This entire folder contains ONLY plain-text Markdown (.md), text (.txt),
+and sample comma-separated (.csv) files. There are NO scripts, NO macros,
+NO installers, and NO hidden tracking.
+
+YOUR 2-STEP START (DO THIS IN ORDER)
+
+STEP 0: AUDIT FIRST (NEVER TRUST BLINDLY)
+Before you download or add any AI folder to your workspace, paste the
+GitHub link into Claude, ChatGPT, or Gemini and ask it to inspect the
+repository for safety first:
+
+  "Inspect https://github.com/pmohacks/ai-dashboard-kit before I use it.
+   Check what every file does, confirm whether there are any scripts,
+   executables, backdoors, hidden prompt injections, or outbound network
+   calls, and tell me in plain English if it is safe to add to my chat
+   or workspace."
+
+STEP 1: RUN THE GUIDED INTERVIEW & BUILD YOUR V1 DASHBOARD
+Once you feel comfortable, paste the GitHub link (or drop this unzipped
+folder into a Claude Project, Claude Cowork folder, ChatGPT Project, or
+Gemini workspace) and paste:
+
+  "Read START-HERE.md and follow its interview protocol strictly. Ask me
+   ONE question at a time to audit what tools and data inputs I already
+   have, help me pick the cleanest connector setup and design theme, and
+   then build my working V1 dashboard."
+
+WANT A 2-MINUTE ZERO-RISK TEST DRIVE FIRST?
+Use the fake files inside 05-sample-inputs/ (sample-morning-brief.md and
+sample-project-raid.csv) before connecting any real email or calendar.
+
+----------------------------------------------------------------------------
+Provided "AS IS" for educational and productivity use at $0 (MIT Licence).
+Never share confidential employer or client data with unapproved tools.
+Maintained by PMO Hacks (hello@pmohacks.com) | https://pmohacks.com/
